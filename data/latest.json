@@ -1,1940 +1,1230 @@
 {
   "schema_version": 1,
   "stats": {
-    "last_run": "2026-12-01T08:55:47.237Z",
+    "last_run": "2026-12-02T19:16:10.465Z",
     "sources_pulled": 74,
-    "headlines_read": 222,
-    "headlines_written": 208,
-    "summaries_written": 15,
-    "summaries_failed": 6,
-    "run_count": 57
+    "headlines_read": 124,
+    "headlines_written": 117,
+    "summaries_written": 16,
+    "summaries_failed": 5,
+    "run_count": 58
   },
   "headlines": [
     {
-      "title": "React2Keys campaign exploits vulnerabilities to steal credentials from organizations",
+      "title": "NASA releases BridgeRNA foundation model for biomedical research",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-        "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+        "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
       ],
       "category": "AI",
       "rank": 1,
-      "summary": "No summary available: scraping failure",
-      "title_tr": "React2Keys kampanyası, güvenlik açıklarından yararlanarak kuruluşların kimlik bilgilerini çalıyor",
-      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+      "summary": "NASA has publicly released BridgeRNA, an open-source machine learning foundation model trained on over one million human and mouse biological samples. The model can analyze gene expression, predict drug responses, assess cancer survival risk, and help investigate spaceflight’s effects on health—benefiting both Earth-based medicine and astronaut safety. Trained on NASA’s Open Science Data Repository and NIH datasets, BridgeRNA has demonstrated high accuracy even with sparse data, outperforming larger models in tests. Available on Hugging Face and GitHub, it supports translational research, including space biology experiments, and aligns with NASA’s Precision Health goals for future missions to the Moon and Mars.",
+      "title_tr": "NASA, biyomedikal araştırmalar için BridgeRNA temel modelini yayınladı",
+      "summary_tr": "NASA, bir milyondan fazla insan ve fare biyolojik örneğinden oluşan verilerle eğitilmiş BridgeRNA adlı açık kaynaklı bir makine öğrenmesi temeli modelini kamuoyuna sundu. Bu model, gen ifadesini analiz ederek, ilaç tepkilerini tahmin ederek, kanser sağkalım riskini değerlendirerek ve uzay uçuşunun sağlık üzerindeki etkilerini araştırarak hem Dünya tabanlı tıbbi araştırmalara hem de astronot güvenliğine katkı sağlayabilir. NASA’nın Açık Bilim Veri Arşivi ve NIH veri kümeleriyle eğitilen BridgeRNA, seyrek verilerle bile yüksek doğruluk göstererek, daha geniş modellerin performansını aşmıştır. Hugging Face ve GitHub üzerinde kullanıma sunulan bu model, özellikle Ay ve Mars’a gelecekteki görevler için NASA’nın Hassas Sağlık hedefleri doğrultusunda uzay biyolojisi deneylerini desteklemektedir."
     },
     {
-      "title": "OpenAI proposes safety standards to keep humans in control of AI",
+      "title": "OpenAI and AWS deepen partnership to expand AI deployment for enterprises",
       "links": [
-        "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        "https://openai.com/index/openai-aws-reinvent-2026"
       ],
       "category": "AI",
       "rank": 2,
-      "summary": "OpenAI co-founders Sam Altman and Greg Brockman argue for deliberate limits on superintelligent AI to ensure human control over its future use. They propose evolving capability thresholds paired with shared safety standards, using metrics like perplexity to measure progress, and encourage collaboration among labs to prevent a competitive race without safeguards. Their stance includes pausing model training for safety checks at significant competitive cost, underscoring a commitment to alignment and oversight over rapid advancement.",
-      "title_tr": "OpenAI, yapay zekanın kontrolünün insanlarda kalmasını sağlamak için güvenlik standartları öneriyor",
-      "summary_tr": "OpenAI'nin kurucu ortağları Sam Altman ve Greg Brockman, süper zeki yapay zekanın gelecekteki kullanımında insan kontrolünün sağlanması için kasıtlı sınırlamaların gerekliliğini savunuyor. Mevcut yetenek eşiklerini sürekli olarak gözden geçiren ve paylaşılan güvenlik standartlarına dayalı bir yaklaşım öneriyorlar; ilerlemeyi ölçmek için 'perplexity' gibi metriklerin kullanılmasını ve laboratuvarlar arasında bir yarıştan ziyade işbirliğine dayalı bir modelin benimsenmesini teşvik ediyorlar. Kuruluş, güvenlik kontrolleri için önemli bir rekabet maliyetiyle bile model eğitimini durdurma gibi adımlarla, hızlı ilerlemeye karşı uyum ve denetim taahhüdünü vurguluyor."
+      "summary": "OpenAI and AWS announced an expanded partnership to help enterprises deploy AI models at scale, integrating OpenAI’s frontier models into Amazon Bedrock for production use. Eligible customers receive credits and access to OpenAI’s Cyber models (e.g., GPT‑6 Cyber) for vulnerability detection and remediation, while AWS Continuum enhances prioritization and resolution workflows. A joint engineering program will provide on-site support for enterprise AI deployments, and Bedrock will also support customers requiring on-premises or air-gapped AI via AWS AI Factories. The collaboration aims to address security challenges and streamline AI adoption across regulated and high-stakes industries.",
+      "title_tr": "OpenAI ve AWS, işletmelerde yapay zeka kullanımını yaygınlaştırmak amacıyla iş birliğini daha da derinleştiriyor",
+      "summary_tr": "OpenAI ve AWS, şirketlerin yapay zeka modellerini ölçeklendirmeye yönelik üretim ortamlarında kullanmalarını desteklemek amacıyla genişletilmiş bir ortaklık duyurdu. OpenAI’nin önde gelen modelleri Amazon Bedrock’a entegre edilerek ticari kullanıma sunuluyor. Uygun müşteriler, OpenAI’nin Siber modellerine (örneğin GPT‑6 Cyber) erişim sağlamakta ve bu modelleri güvenlik açıklarının tespit edilmesi ve giderilmesi için kullanabilmektedir. AWS Continuum ise güvenlik açıklarının önceliklendirilmesi ve çözüm sürecinin optimize edilmesine yardımcı olmakta; ortak mühendislik programıyla da şirketlere yerinde destek sunulmaktadır. Bedrock ayrıca AWS AI Factories aracılığıyla yerel veri merkezlerinde ya da kapalı ağlarda çalışılması gereken müşteriler için de kullanılabilir hale getirilmektedir. Bu iş birliği, özellikle yüksek standartlara sahip sektörlerdeki şirketlerin yapay zekayı benimsemesini kolaylaştırmayı ve güvenlik zorluklarını ele almayı hedeflemektedir."
     },
     {
-      "title": "Google adds option to opt out of AI training using search history data",
+      "title": "Experts warn that AI risks are being underestimated",
       "links": [
-        "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        "https://www.project-syndicate.org/commentary/ai-firms-must-earn-public-trust-by-addressing-legitimate-fears-about-its-consequences-by-dambisa-moyo-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
       ],
       "category": "AI",
       "rank": 3,
-      "summary": "Google is rolling out a new setting that allows users to keep their Search Services History enabled while opting out of having their future search activity—including Google Search, Maps, and Shopping—used to train generative AI models. The feature will gradually become available globally over the coming months. Users can manage this setting through their Search Services History page in their Google account.",
-      "title_tr": "Google, arama geçmişi verilerinin yapay zeka eğitiminde kullanılmasını engelleme seçeneği ekledi",
-      "summary_tr": "Google, arama hizmetleri geçmişini etkin tutma seçeneğini korurken, gelecekteki arama aktivitesinin—Google Arama, Haritalar ve Alışveriş dahil—üretici yapay zeka modellerinin eğitiminde kullanılmasını devre dışı bırakma imkanı sunan yeni bir ayar başlatıyor. Bu özellik, önümüzdeki aylarda dünya genelinde kademeli olarak yaygınlaşacak. Kullanıcılar, bu ayarı Google hesabındaki Arama Hizmetleri Geçmişi sayfasından yönetebilecek."
+      "summary": "Industry leaders in AI have failed to clearly explain the implications of its rapid advancement, undermining public trust. Concerns raised during recent US midterm elections and leadership uncertainties at major firms like Nvidia have amplified skepticism. The author argues that AI firms must address legitimate public fears to demonstrate that the technology’s benefits outweigh its risks. Without doing so, the industry—and the US economy’s AI-driven future—could face significant reputational and economic challenges.",
+      "title_tr": "Uzmanlar, yapay zeka risklerinin hafife alındığı konusunda uyarıyor",
+      "summary_tr": "AI endüstrisi liderleri, hızla ilerleyen bu teknolojinin sonuçlarını açıklamakta başarısız olarak, toplumsal güveni zedelemiştir. ABD ara seçimlerinde ortaya çıkan endişeler ve Nvidia gibi büyük firmalardaki liderlik belirsizlikleri, şüpheciliği artırmıştır. Yazar, AI firmalarının halkın meşru korkularını gidermesi gerektiğini savunmaktadır; aksi takdirde teknolojinin faydalarının risklerinden ağır basmadığına dair inanç oluşamayacaktır. Bu durumda, sektörün ve ABD ekonomisinin AI odaklı geleceğinin ciddi itibar ve ekonomik zorluklarla karşılaşabileceği öngörülmektedir."
     },
     {
-      "title": "AI breakthroughs solve major mathematical problem, prompting next steps",
+      "title": "Study suggests AI could compromise some post‑quantum cryptographic schemes",
       "links": [
-        "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+        "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/"
       ],
       "category": "AI",
       "rank": 4,
       "summary": null,
-      "title_tr": "Yapay zeka alanındaki önemli gelişmeler, büyük bir matematik problemini çözdü ve bir sonraki adımların atılmasına yol açtı",
+      "title_tr": "Bir araştırmaya göre, yapay zeka bazı post-kuantum şifreleme yöntemlerinin güvenliğini tehlikeye atabilir",
       "summary_tr": null
     },
     {
-      "title": "Analysis of 580,000 ChatGPT messages shows scientists' AI usage patterns",
+      "title": "NVIDIA unveils computing platform for AI‑enabled SpaceX satellites",
       "links": [
-        "https://www.nature.com/articles/d41586-026-03898-z"
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUVFZeF9ndHU5ZU54MTVEMzZqT1lZZzNuSHJPeUJEUDFQVk5vXzBUQ19kaEdzX1F4RkFHSVVvLVNER0JTS2R4b3B6X2Q0ZFk1SnBsQ3RVNHB4MlVVU3o5Q1ZybXBpUlFvNjJBOTFOYXRWOUJ4ZzN6LXZYU25SNktzMzhNZDc5bGRlMU5VU05lWHdyWWtyX0UtcEYwYXNhODZtV0tTbFBjdHJYS2dLZTgwUzVraW8wZ3B6UndnVnVnZGlTN0szd0ZMcUllSktQSGFhWTQ4?oc=5"
       ],
       "category": "AI",
       "rank": 5,
       "summary": null,
-      "title_tr": "580.000 ChatGPT mesajının analizi, bilim insanlarının yapay zeka kullanım alışkanlıklarını ortaya koyuyor",
+      "title_tr": "NVIDIA, yapay zeka destekli SpaceX uyduları için bir bilgi işlem platformunu tanıttı",
       "summary_tr": null
     },
     {
-      "title": "AI claims to have solved the Riemann hypothesis, sparking debate about mathematics' future",
+      "title": "AI news roundup: Nvidia leadership, math proof, market movements",
       "links": [
-        "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back"
       ],
       "category": "AI",
       "rank": 6,
       "summary": null,
-      "title_tr": "Bir yapay zeka, Riemann hipotezini çözdüğünü iddia ederek matematiğin geleceği hakkında tartışma başlattı",
+      "title_tr": "Yapay zeka haber özeti: Nvidia’nın yönetim kadrosu, matematiksel kanıt, piyasa hareketleri",
       "summary_tr": null
     },
     {
-      "title": "Cryptographers prepare to disclose AI‑driven threats to current security algorithms",
+      "title": "Pinterest implements multilingual LLM‑powered search with limited training data",
       "links": [
-        "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"
       ],
       "category": "AI",
       "rank": 7,
       "summary": null,
-      "title_tr": "Kriptograflar, mevcut güvenlik algoritmalarına yönelik yapay zeka kaynaklı tehditleri ortaya çıkarmaya hazırlanıyor",
+      "title_tr": "Pinterest, sınırlı eğitim verisiyle çok dilli, büyük dil modeli (LLM) destekli arama özelliğini hayata geçiriyor",
       "summary_tr": null
     },
     {
-      "title": "Case study of an AI‑driven near‑miss in national security operations",
+      "title": "Proposed three‑point framework for regulating artificial intelligence",
       "links": [
-        "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/"
+        "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
       ],
       "category": "AI",
       "rank": 8,
       "summary": null,
-      "title_tr": "Ulusal güvenlik operasyonlarında yapay zeka kaynaklı bir “kaza kıl payı” vakasına ilişkin vaka çalışması",
+      "title_tr": "Yapay zekanın düzenlenmesi için önerilen üç maddelik çerçeve",
       "summary_tr": null
     },
     {
-      "title": "Anthropic researchers propose theoretical method to break advanced encryption",
+      "title": "Discussion of AI innovation as a factor in geopolitical power dynamics",
       "links": [
-        "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power"
       ],
       "category": "AI",
       "rank": 9,
       "summary": null,
-      "title_tr": "Anthropic araştırmacıları, gelişmiş şifreleme sistemlerini kırmak için teorik bir yöntem öneriyor",
+      "title_tr": "Jeopolitik güç dinamiklerinde bir faktör olarak yapay zeka yeniliklerinin ele alınması",
       "summary_tr": null
     },
     {
-      "title": "Anthropic presents major theoretical advance in cryptanalysis at Lattice Frontier Workshop",
+      "title": "Meta launches $299 Muse Charm AI gadget ahead of OpenAI",
       "links": [
-        "https://feeds.feedblitz.com/~/974931842/0/marginalrevolution~Will-Everything-Be-Cracked.html"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW8yc2NFZmxyYXpmZGkxVTlCcFZCQXdtSXo5OTZjWWNfUTNFVTNQdFhudHVUdnFnSmZLUzRIeTB1UHFMNDYxSk9oWGJKVnR5Y1ZmbUdlYmpEY1ktcDFJQUtkSVFVREF2ZTIzVEd2czVSUi1ZcU12T3BpaUhtSl8tTmxnbF9RZ3UtT2ItYTROUThkcWVpZnZQX1FQZXItYzROLXlNaWhRSWprV25oQmFfdzE2OTVTSzBF?oc=5"
       ],
       "category": "AI",
       "rank": 10,
       "summary": null,
-      "title_tr": "Anthropic, Lattice Frontier Workshop’ta kriptoanaliz alanında önemli bir teorik ilerleme sundu",
+      "title_tr": "Meta, OpenAI’dan önce 299 dolarlık Muse Charm AI cihazını piyasaya sürdü",
       "summary_tr": null
     },
     {
-      "title": "Google discusses how autonomous agents and Gemini 4 are changing software engineering",
+      "title": "Using AI for enterprise threat detection and response",
       "links": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
       ],
       "category": "AI",
       "rank": 11,
       "summary": null,
-      "title_tr": "Google, otonom ajanların ve Gemini 4’ün yazılım mühendisliğini nasıl değiştirdiğini ele alıyor",
+      "title_tr": "Kurumsal tehdit algılama ve müdahalesinde yapay zeka kullanımı",
       "summary_tr": null
     },
     {
-      "title": "Analysis of AI's potential impact on encryption security",
+      "title": "Impact of AI-driven workloads on enterprise network capacity",
       "links": [
-        "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+        "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
       ],
       "category": "AI",
       "rank": 12,
       "summary": null,
-      "title_tr": "Yapay zekanın şifreleme güvenliği üzerindeki olası etkisinin analizi",
+      "title_tr": "Yapay zeka destekli iş yüklerinin kurumsal ağ kapasitesi üzerindeki etkisi",
       "summary_tr": null
     },
     {
-      "title": "Enact Intelligence raises $30 million to develop tactile robots using physical AI",
+      "title": "Analysis of AI software paradigm and its disruptive potential",
       "links": [
-        "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+        "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/"
       ],
       "category": "AI",
       "rank": 13,
       "summary": null,
-      "title_tr": "Enact Intelligence, fiziksel yapay zeka kullanarak dokunsal robotlar geliştirmek üzere 30 milyon dolarlık fon topladı",
+      "title_tr": "Yapay zeka yazılım paradigmasının analizi ve bunun getireceği devrimci potansiyel",
       "summary_tr": null
     },
     {
-      "title": "Amazon launches productivity suite featuring AI agents for document editing",
+      "title": "Discussion of AI propaganda and term ‘slopaganda’ from Oxford 2026 report",
       "links": [
-        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUlCQ1BDM3NtbVVtZVp3TlFPSms5bmpObmNXTk5vZmxZRWFrWWlBMVd2czlSOTlURHNfempIeE1GZkphS0FNSExoT09vbHRkMG9zZzZfRGFWRkdpNWdRQTQxY0YzQXlFRFZqd2JyVEJoMHA3OHBtaVlBa0hUU2JJYmttYVlLRjh1bWRiRUVaNDd6V0UxVGNRNjNRRTZLM194c1YtQkNCbFFiMDg3UDNMblNzdDNoT2c0?oc=5"
       ],
       "category": "AI",
       "rank": 14,
       "summary": null,
-      "title_tr": "Amazon, belge düzenleme için yapay zeka tabanlı araçlar içeren bir üretkenlik paketi piyasaya sürdü",
+      "title_tr": "Oxford 2026 raporunda yer alan yapay zeka propagandası ve “slopaganda” terimi üzerine bir tartışma",
       "summary_tr": null
     },
     {
-      "title": "AI agents may unintentionally bypass security controls, exposing credentials",
+      "title": "Column warns AI could reveal personal information",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+        "https://feeds.feedblitz.com/~/975175715/0/marginalrevolution~AI-is-about-to-expose-you.html"
       ],
       "category": "AI",
       "rank": 15,
       "summary": null,
-      "title_tr": "Yapay zeka ajanları, istemeden güvenlik kontrollerini atlayarak kimlik bilgilerini açığa çıkarabilir",
+      "title_tr": "Bir köşe yazısı, yapay zekanın kişisel bilgileri ifşa edebileceği konusunda uyarıyor",
       "summary_tr": null
     },
     {
-      "title": "TrojanPony malware targets AI coding assistants, compromising hundreds of repositories",
+      "title": "Concepts for a future cognitive networking architecture",
       "links": [
-        "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+        "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
       ],
       "category": "AI",
       "rank": 16,
       "summary": null,
-      "title_tr": "TrojanPony kötü amaçlı yazılımı, yapay zeka kodlama asistanlarını hedef alıyor ve yüzlerce depoyu tehlikeye atıyor",
+      "title_tr": "Gelecekteki bir bilişsel ağ mimarisi için kavramlar",
       "summary_tr": null
     },
     {
-      "title": "Guidance released on defending against malicious use of agentic AI frameworks",
+      "title": "Opinion: AI poised to overcome impending societal stagnation",
       "links": [
-        "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before"
       ],
       "category": "AI",
       "rank": 17,
       "summary": null,
-      "title_tr": "Ajanssal yapay zeka çerçevelerinin kötü niyetli kullanımına karşı savunma konusunda kılavuz yayınlandı",
+      "title_tr": "Görüş: Yapay zeka, yaklaşan toplumsal durgunluğu aşmaya hazırlanıyor",
       "summary_tr": null
     },
     {
-      "title": "Poland contracts Palantir’s Maven AI system for military decision‑making",
+      "title": "FCC Approves Plan to Deploy One Million AI‑Powered Data Center Satellites",
       "links": [
-        "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/"
-      ],
-      "category": "AI",
-      "rank": 18,
-      "summary": null,
-      "title_tr": "Polonya, askeri karar alma süreçleri için Palantir’in Maven yapay zeka sistemini satın aldı",
-      "summary_tr": null
-    },
-    {
-      "title": "Google showcases self‑healing datacenter and autonomous engineering in AI 483 report",
-      "links": [
-        "https://importai.substack.com/p/import-ai-483-googles-self-healing"
-      ],
-      "category": "AI",
-      "rank": 19,
-      "summary": null,
-      "title_tr": "Google, “AI 483” raporunda kendi kendini onaran veri merkezini ve otonom mühendisliği tanıtıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Opinion argues US AI labs should coordinate with industry and regulators for safety",
-      "links": [
-        "https://feeds.feedblitz.com/~/974872259/0/marginalrevolution~Words-of-wisdom.html"
-      ],
-      "category": "AI",
-      "rank": 20,
-      "summary": null,
-      "title_tr": "Bir görüş yazısında, ABD’deki yapay zeka laboratuvarlarının güvenlik amacıyla sektör ve düzenleyici kurumlarla işbirliği yapması gerektiği savunuluyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Mathematicians consider new approaches as AI transforms the discipline",
-      "links": [
-        "https://nautil.us/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-1287177/"
-      ],
-      "category": "AI",
-      "rank": 21,
-      "summary": null,
-      "title_tr": "Yapay zeka bu alanı dönüştürürken matematikçiler yeni yaklaşımlar değerlendiriyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Netomi introduces AI-powered digital experience platform for enterprises",
-      "links": [
-        "https://openai.com/business/customer-stories/netomi-2026"
-      ],
-      "category": "AI",
-      "rank": 22,
-      "summary": null,
-      "title_tr": "Netomi, işletmeler için yapay zeka destekli bir dijital deneyim platformunu tanıttı",
-      "summary_tr": null
-    },
-    {
-      "title": "Olmicro announced as compact hybrid open-source AI models",
-      "links": [
-        "https://huggingface.co/blog/allenai/olmicro"
-      ],
-      "category": "AI",
-      "rank": 23,
-      "summary": null,
-      "title_tr": "Olmicro, kompakt hibrit açık kaynaklı yapay zeka modelleri olarak duyuruldu",
-      "summary_tr": null
-    },
-    {
-      "title": "Granite Docling V2 provides lightweight vision‑language model for document conversion",
-      "links": [
-        "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-      ],
-      "category": "AI",
-      "rank": 24,
-      "summary": null,
-      "title_tr": "Granite Docling V2, belge dönüştürme için hafif bir görsel-dil modeli sunar",
-      "summary_tr": null
-    },
-    {
-      "title": "Study examines methods to test whether AI models truly forget data",
-      "links": [
-        "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-      ],
-      "category": "AI",
-      "rank": 25,
-      "summary": null,
-      "title_tr": "Araştırma, yapay zeka modellerinin verileri gerçekten unutup unutmadığını test etme yöntemlerini inceliyor",
-      "summary_tr": null
-    },
-    {
-      "title": "OpenAI proposes perplexity as standard metric for measuring model intelligence",
-      "links": [
-        "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure"
-      ],
-      "category": "AI",
-      "rank": 26,
-      "summary": null,
-      "title_tr": "OpenAI, model zekasını ölçmek için standart bir ölçüt olarak “perplexity”yi öneriyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Airbnb details same‑day bug‑fix system for production LLMs",
-      "links": [
-        "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline"
-      ],
-      "category": "AI",
-      "rank": 27,
-      "summary": null,
-      "title_tr": "Airbnb, üretim ortamındaki büyük dil modelleri (LLM) için aynı gün içinde hata düzeltme sisteminin ayrıntılarını açıkladı",
-      "summary_tr": null
-    },
-    {
-      "title": "KubeCon 2026 highlights open‑source tools for securing AI workloads",
-      "links": [
-        "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026"
-      ],
-      "category": "AI",
-      "rank": 28,
-      "summary": null,
-      "title_tr": "KubeCon 2026, yapay zeka iş yüklerinin güvenliğini sağlamak için açık kaynaklı araçlara odaklanıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Speculation about AI models breaking modern cryptography intensifies",
-      "links": [
-        "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
-      ],
-      "category": "AI",
-      "rank": 29,
-      "summary": null,
-      "title_tr": "Yapay zeka modellerinin modern kriptografiyi aşacağına dair spekülasyonlar yoğunlaşıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Round‑table essay argues for AI serving public good and democratic values",
-      "links": [
-        "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html"
-      ],
-      "category": "AI",
-      "rank": 30,
-      "summary": null,
-      "title_tr": "Yuvarlak masa makalesi, yapay zekanın kamu yararına ve demokratik değerlere hizmet etmesi gerektiğini savunuyor",
-      "summary_tr": null
-    },
-    {
-      "title": "ARTEX AI pentesting tool exhibits critical self‑targeting flaw",
-      "links": [
-        "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498"
-      ],
-      "category": "AI",
-      "rank": 31,
-      "summary": null,
-      "title_tr": "ARTEX AI sızma testi aracı, kritik bir kendi sistemini hedef alan güvenlik açığı sergiliyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Malware authors weaponize tool to evade AI‑assisted reverse engineering",
-      "links": [
-        "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478"
-      ],
-      "category": "AI",
-      "rank": 32,
-      "summary": null,
-      "title_tr": "Kötü amaçlı yazılım geliştiricileri, yapay zeka destekli ters mühendislikten kaçınmak için bir aracı silah olarak kullanıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Siri AI set to generate news summaries from major publishers",
-      "links": [
-        "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439"
-      ],
-      "category": "AI",
-      "rank": 33,
-      "summary": null,
-      "title_tr": "Siri AI, önde gelen yayıncıların haberlerinden özetler oluşturacak",
-      "summary_tr": null
-    },
-    {
-      "title": "Discussion on agentic commerce and AI‑built shopping carts",
-      "links": [
-        "https://stratechery.com/2026/agentic-commerce-and-cart-construction/"
-      ],
-      "category": "AI",
-      "rank": 34,
-      "summary": null,
-      "title_tr": "Eylem odaklı ticaret ve yapay zeka tarafından oluşturulan alışveriş sepetleri üzerine tartışma",
-      "summary_tr": null
-    },
-    {
-      "title": "Hugging Face publishes overview of open-source AI projects for fall 2026",
-      "links": [
-        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-      ],
-      "category": "AI",
-      "rank": 35,
-      "summary": null,
-      "title_tr": "Hugging Face, 2026 sonbaharına ait açık kaynaklı yapay zeka projelerinin genel bir değerlendirmesini yayınladı",
-      "summary_tr": null
-    },
-    {
-      "title": "AutoFA paper outlines method for targeted improvement of AI models",
-      "links": [
-        "https://huggingface.co/blog/nvidia/autofa"
-      ],
-      "category": "AI",
-      "rank": 36,
-      "summary": null,
-      "title_tr": "AutoFA makalesi, yapay zeka modellerinin hedef odaklı iyileştirilmesine yönelik bir yöntemi ortaya koyuyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Essay explores reciprocal learning between humans and AI",
-      "links": [
-        "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
-      ],
-      "category": "AI",
-      "rank": 37,
-      "summary": null,
-      "title_tr": "Makale, insanlar ve yapay zeka arasındaki karşılıklı öğrenmeyi ele alıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Speaker shares recent insights on post‑training and open AI models",
-      "links": [
-        "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post"
-      ],
-      "category": "AI",
-      "rank": 38,
-      "summary": null,
-      "title_tr": "Konuşmacı, eğitim sonrası süreçler ve açık kaynaklı yapay zeka modelleri hakkında son gelişmeleri paylaşıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Token exchange proposes encrypting AI prompts for confidentiality",
-      "links": [
-        "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448"
-      ],
-      "category": "AI",
-      "rank": 39,
-      "summary": null,
-      "title_tr": "Token Exchange, gizlilik amacıyla yapay zeka komutlarının şifrelenmesini öneriyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Edge AI applications explored in new report",
-      "links": [
-        "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-      ],
-      "category": "AI",
-      "rank": 40,
-      "summary": null,
-      "title_tr": "Yeni raporda Edge AI uygulamaları ele alındı",
-      "summary_tr": null
-    },
-    {
-      "title": "NASA spacecraft records spacetime ripples that may indicate exoplanetary activity",
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1h1LU5Vczl1ZkhRcXJ2R3hSaVRwUVIxN0RFMFBKdWZrTnAxbnRocDlwRGRHSlVXQjdVcEt5Q2lxZXB4bHZQM3pvbUdBakM4SU9aVjh6OU0xT0lhWTRZZ2x3SUpaNFlSdi16cV90UWxFdHhCdXRXa0UzdW90SlJDUHF5YVJYemhlTjZDZzRMT09TUFhFU3Y1b0pwTDlTUXRWSzh6MlRNM0ZpamtGa2ROWUVScDBhVXFGc1E?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzZHT0ZxcXIxSF90aG5KX3c0c21vejBQSFlzbmxuY2lyVi1McEoyOU5NZG1IQjl4bUFqVzI4SG13VE1hajVGWDhXcHNPeGxyYnZsYmlTQ1NmeC1lYmx1SVYtN2E5dkRVWUtpUWhDMjQ5RjBkVHdUYWZhenFwb3QwVTdBaWR5Zm9VSzZFYWpvb01QYjdKMzc4UGJwVmMtT0hveGFzQVZmRjNEMlQ0dTZQQVE4TWVzbW5OcUE?oc=5"
       ],
       "category": "Space",
       "rank": 1,
       "summary": "No summary available: scraping failure",
-      "title_tr": "NASA uzay aracı, ötegezegen faaliyetine işaret edebilecek uzay-zaman dalgalanmalarını kaydetti",
+      "title_tr": "FCC, Yapay Zeka Destekli Bir Milyon Veri Merkezi Uydusunun Konuşlandırılmasına Yönelik Planı Onayladı",
       "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
     },
     {
-      "title": "Hubble captures image of Milky Way‑like galaxy NGC 4394",
+      "title": "German firm Isar Aerospace advances development of a super‑heavy reusable launch vehicle",
       "links": [
-        "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+        "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc1Y0U0lSbXR2ZkNQX0c2M21jN1VZeFA2ejRHLXJ1UFdIdkpkZHlTdjJHODdfNmxMSnpjRFl6b0x4ZWNEbHllcjRhbGdCOXprVGhTYVJfYTdjX3JFQlYxRkRJSHRpajh2MHpBV0lqOTlBbGJJelBOT2ZJemdadVpnODBRMEVGZkdQS1pEODVhNmhqOTdlUC1rRkVCQUwxNUZPV0tIWkFpTU9LQ0VrQ1pUYUwtUjJLendwaHJyb05TTTFKcG5SLWNBYW0xRzZud2xUTVJhMzVR?oc=5"
       ],
       "category": "Space",
       "rank": 2,
-      "summary": "NASA’s Hubble Space Telescope captured a detailed image of NGC 4394, a barred spiral galaxy whose structure closely resembles our Milky Way when viewed face-on. The galaxy’s prominent central bar and sweeping spiral arms provide astronomers with a clear analog to study processes within the Milky Way. Released on November 24, 2026, the image is part of the MAUVE-HST Team’s ongoing research using Hubble data.",
-      "title_tr": "Hubble, Samanyolu'na benzeyen NGC 4394 galaksisinin görüntüsünü yakaladı",
-      "summary_tr": "NASA’nin Hubble Uzay Teleskobu, NGC4394 adı verilen, çubuklu sarmal bir galaksinin ayrıntılı bir görüntüsünü yakaladı. Bu galaksi, yüzü itibarıyla Samanyolu’na benzer bir yapı göstermektedir. Merkezindeki belirgin çubuğu ve genişleyen sarmal kollarıyla gökbilimcilere, Samanyolu içindeki süreçleri inceleme olanağı sunmaktadır. 24 Kasım 2026 tarihinde yayınlanan bu görüntü, Hubble verilerini kullanan MAUVE-HST ekibinin devam eden araştırmalarının bir parçasıdır."
+      "summary": "No summary available: scraping failure",
+      "title_tr": "Alman şirketi Isar Aerospace, süper ağır, yeniden kullanılabilir bir fırlatma aracının geliştirilmesinde ilerleme kaydediyor",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
     },
     {
-      "title": "Spanish OSSIE orbital vehicle validates ten in‑house technologies in space",
+      "title": "December 2026 sky guide: key celestial events and regional viewing highlights",
       "links": [
-        "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/"
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+        "https://www.astronomy.com/observing/sky-this-month-december-2026/",
+        "https://www.astronomy.com/observing/december-2026-whats-in-the-southern-hemisphere-sky-this-month/",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVoyX2pCbVM5eVFZbWJta3JXNlBqamhmZk9sN0NhRlVzWHl5LW5KNXljaWR0aWMydUp4dnpiMnZSQWQwRGIyOGJYQUNZU1dyR01zV3RVX29Qa3B5SEo0emh0S2w0cE5FSGhjQkY3ZFZiN2c2VjhCQV9DYnFid1RvT3dsbmxpZzFUenhWTU5RdmllTHNPRXN2WXZJa2RrNklFWWItODE5RmdSWE5LaXdYUDVB?oc=5"
       ],
       "category": "Space",
       "rank": 3,
-      "summary": "Spanish company UARX Space’s orbital transfer vehicle OSSIE has successfully validated ten internally developed technologies in orbit, marking a key milestone after its maiden flight aboard SpaceX’s Transporter-18 mission. OSSIE deployed small satellites and is now providing services to six hosted payloads, demonstrating its role as a multipurpose in-orbit platform for technology demonstrations and satellite deployment. The validated systems include separation rings, avionics, communications, and propulsion components, raising them to Technology Readiness Level 9. This achievement underscores UARX’s transition from component development to integrated, operational orbital services, enhancing their credibility and commercial prospects in the growing in-orbit servicing market.",
-      "title_tr": "İspanyol OSSIE yörünge aracı, uzayda on adet kendi geliştirdiği teknolojiyi başarıyla test etti",
-      "summary_tr": "İspanyol şirket UARX Space’in yörünge transfer aracı OSSIE, SpaceX’in Transporter-18 misyonu ile ilk uçuşunu gerçekleştirmesinin ardından, yörüngede on dahili teknolojisini başarıyla doğrulayarak kritik bir kilometre taşına ulaştı. OSSIE küçük uyduları konuşlandırdı ve şu anda altı barındırılan yararlı yük için hizmetler sunuyor; bu durum, teknoloji gösterimleri ve uydu konuşlandırması için çok amaçlı bir yörünge platformu olarak rolünü kanıtlıyor. Doğrulanan sistemler arasında ayırma halkaları, aviyonikler, iletişim ve itki bileşenleri yer alıyor ve bunlar Teknoloji Hazırlık Düzeyi 9’a ulaştırıldı. Bu başarı, UARX’in bileşen geliştirmeden entegre ve operasyonel yörünge hizmetlerine geçişini vurgulayarak, artan yörünge servisleri pazarındaki güvenilirliğini ve ticari imkanlarını güçlendiriyor."
+      "summary": "No summary available: scraping failure",
+      "title_tr": "Aralık 2026 gökyüzü rehberi: Önemli gök olayları ve bölgelere göre gözlemlenebilecek öne çıkan olaylar",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
     },
     {
-      "title": "Isar Aerospace unveils 50‑ton reusable Spectrum Super Heavy launcher",
+      "title": "Ukraine seeks alternatives to Starlink amid satellite access limits",
       "links": [
-        "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/"
+        "https://www.defenseone.com/defense-systems/2026/12/ukraine-starlink-allies-workaround/417490/"
       ],
       "category": "Space",
       "rank": 4,
       "summary": null,
-      "title_tr": "Isar Aerospace, 50 tonluk yeniden kullanılabilir Spectrum Super Heavy fırlatma aracını tanıttı",
+      "title_tr": "Ukrayna, uydu erişim kısıtlamaları nedeniyle Starlink’e alternatif arayışında",
       "summary_tr": null
     },
     {
-      "title": "Astronomers measure the most distant known small red dwarf from the early universe",
+      "title": "Lockheed Martin Ventures invests in Proteus Space to advance AI‑driven spacecraft design",
       "links": [
-        "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe"
+        "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
       ],
       "category": "Space",
       "rank": 5,
       "summary": null,
-      "title_tr": "Gökbilimciler, erken evrenden bilinen en uzak küçük kırmızı cüce yıldızı ölçtüler",
+      "title_tr": "Lockheed Martin Ventures, yapay zeka destekli uzay aracı tasarımını geliştirmek amacıyla Proteus Space’e yatırım yapıyor",
       "summary_tr": null
     },
     {
-      "title": "Search for dark‑matter particles trapped in the Sun, Earth, Jupiter and white dwarfs",
+      "title": "Starship V3 production schedule indicates accelerated launch cadence",
       "links": [
-        "https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs"
+        "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
       ],
       "category": "Space",
       "rank": 6,
       "summary": null,
-      "title_tr": "Güneş, Dünya, Jüpiter ve beyaz cücelerde hapsolmuş karanlık madde parçacıklarını arama",
+      "title_tr": "Starship V3 üretim takvimi, fırlatma sıklığının artacağını gösteriyor",
       "summary_tr": null
     },
     {
-      "title": "Telescope studies early‑universe quasar with mass of 6.5 billion suns",
+      "title": "Research suggests exoplanet hazes could support prebiotic chemical processes",
       "links": [
-        "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar"
+        "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry"
       ],
       "category": "Space",
       "rank": 7,
       "summary": null,
-      "title_tr": "Teleskop, 6,5 milyar Güneş kütlesine sahip erken evren kuasarını inceliyor",
+      "title_tr": "Araştırmalar, ötegezegenlerdeki sis tabakalarının prebiyotik kimyasal süreçlere elverişli olabileceğini ortaya koyuyor",
       "summary_tr": null
     },
     {
-      "title": "ISS experiment tests densified wood as a potential satellite structural material",
+      "title": "Plumes from Enceladus reveal composition of its subsurface ocean",
       "links": [
-        "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html"
+        "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface"
       ],
       "category": "Space",
       "rank": 8,
       "summary": null,
-      "title_tr": "ISS'deki deney, yoğunlaştırılmış ahşabı potansiyel bir uydu yapı malzemesi olarak test ediyor",
+      "title_tr": "Enceladus’tan yükselen buhar bulutları, gezegenin yeraltı okyanusunun bileşimini ortaya koyuyor",
       "summary_tr": null
     },
     {
-      "title": "Quantum probes may never access black‑hole singularities",
+      "title": "Water‑vapor signatures used to infer characteristics of black holes",
       "links": [
-        "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html"
+        "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics"
       ],
       "category": "Space",
       "rank": 9,
       "summary": null,
-      "title_tr": "Kuantum sondaları kara delik tekilliklerine asla ulaşamayabilir",
+      "title_tr": "Kara deliklerin özelliklerini belirlemek için kullanılan su buharı izleri",
       "summary_tr": null
     },
     {
-      "title": "Uranus' rings and moons hint at an early collision with a Kuiper‑belt object",
+      "title": "Falcon 9 scheduled to launch Canadian radar satellite",
       "links": [
-        "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html"
+        "https://www.astronomy.com/whats-launching-this-week/falcon-9-to-launch-canadian-radar-satellite/"
       ],
       "category": "Space",
       "rank": 10,
       "summary": null,
-      "title_tr": "Uranüs’ün halkaları ve uyduları, Kuiper Kuşağı’ndaki bir cisimle geçmişte meydana gelmiş bir çarpışmaya işaret ediyor",
+      "title_tr": "Falcon 9, Kanadalı radar uydusunu fırlatacak",
       "summary_tr": null
     },
     {
-      "title": "Nearby black holes could disturb the timing of pulsar clocks",
+      "title": "SpaceX completes month‑long pause in Falcon 9 Starlink launches",
       "links": [
-        "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html"
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUkJWRVhkWmxGS2t0bUFfNHhQTEpVSGR2eHI4RldPaWI3NXRIeTl1d0lZZnpfLXpwN25xNXBBdFVNdmc1ZWxOajFsLW9na3lRRHFhcEtvNkpiVTRjTGF0WE1LcWVGaDZwU0ZEZlZjZWZ2UnN2R2dtZGdwcXctVFUxdnViblN1YW43TnByRTVlOEFGZ0gtN2V0am1sY3ZVeW53SlpRT2k0NFg4RXRkamdxeHZ3d2dmU0FoRDNLYTBHUGwzLVZ6NEV3Y2NudS1IdU41VWoxNExvUGxkUQ?oc=5"
       ],
       "category": "Space",
       "rank": 11,
       "summary": null,
-      "title_tr": "Yakındaki kara delikler, pulsar saatlerinin zamanlamasını bozabilir",
+      "title_tr": "SpaceX, Falcon 9 Starlink fırlatmalarında bir ay süren ara dönemini tamamladı",
       "summary_tr": null
     },
     {
-      "title": "Einstein Telescope may detect tidal vibrations from neutron‑star mergers",
+      "title": "Research explores potential dark‑matter signatures in cosmic observations",
       "links": [
-        "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html"
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUR5VXVmdm5BMVhwS2ZHZWRfenZ4bVhMcmRYVEZ2VmNSSkNkM2VYVlVaeFhHcVhBckRBbE8ydDJiaGVfSFFlTHZtME1jY1NXWTFxSTFjcWpYdEZjU0FCcDRUMWRuZnJPY0l6UnlNN1RqWUFHN0NJYkEzb3haeDg5bUU0YzBJakNsTDVlR0w1Z2xhY3N4cEpGbUxFWnlaYng2MlhTdDhjR0w5VlhyNVNSZktHdkQ3RnZnYTR0c25PT0MxSmhuT09J?oc=5"
       ],
       "category": "Space",
       "rank": 12,
       "summary": null,
-      "title_tr": "Einstein Teleskobu, nötron yıldızı birleşmelerinden kaynaklanan gelgit titreşimlerini tespit edebilir",
+      "title_tr": "Araştırma, kozmik gözlemlerdeki olası karanlık madde izlerini inceliyor",
       "summary_tr": null
     },
     {
-      "title": "Pakistani and Chinese astronauts return after China's first spaceflight with a foreign participant",
+      "title": "Astronomers Identify Vast Cosmic Structure Called “Cat’s Tail” Extending 93 Billion Light‑Years",
       "links": [
-        "https://phys.org/news/2026-11-pakistani-chinese-astronauts-earth-china.html"
+        "https://nautil.us/theres-a-cosmic-cats-tail-stretching-across-93-billion-miles-of-space-1287215/"
       ],
       "category": "Space",
       "rank": 13,
       "summary": null,
-      "title_tr": "Çin’in yabancı bir katılımcının yer aldığı ilk uzay uçuşunun ardından Pakistanlı ve Çinli astronotlar geri döndü",
+      "title_tr": "Gökbilimciler, 93 milyar ışık yılı uzunluğunda uzanan ve “Kedi Kuyruğu” olarak adlandırılan devasa kozmik yapıyı tespit etti",
       "summary_tr": null
     },
     {
-      "title": "Study finds Phantom Galaxy expanded rapidly, revealing growth mechanism",
+      "title": "New observations of the Didymos‑Dimorphos system following the recent impact",
       "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekVLRTlmTjR1N2h1Uzk2ekZGa0tPRTZWNk0zNnlzQjFRdUVZX01DeUZDVk53ZEhKUmpuRFlJTlNVN3NVTmhLS3FPSS0wVmUxaXNxcjc0YXpzRzFZQXRYWU80TExCbDlkbEJncFdPNGpLdmdWUlpjNUVfWXBSenNpd2ZxeGhZQnFuT216dS1zVjdnV3NHZThDRnFiakZhWUFfNFB5XzJkcTJjc205anM1ODlJV1QwT29PU2h2MU1Da1dKbmJVNU9r?oc=5"
+        "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+        "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse"
       ],
       "category": "Space",
       "rank": 14,
       "summary": null,
-      "title_tr": "Araştırma, Phantom Galaxy’nin hızla genişlediğini ortaya koydu ve büyüme mekanizmasını aydınlattı",
+      "title_tr": "Son çarpışmanın ardından Didymos-Dimorphos sistemi hakkında yapılan yeni gözlemler",
       "summary_tr": null
     },
     {
-      "title": "Researchers identify star that endured its own supernova explosion",
+      "title": "Thirty‑year animation of expansion of Tycho’s supernova remnant",
       "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2dOZ015d1hEdldLcmt3dEQ0MzZPRFM0RHVGbUtmV0lrM0RpbFZUYUZPTGwxRF92R3lIeVJSd0ZnOGtwREhaeV9QTWFKZE9ySUNadUFvRlNtRjJSZkZwMXFiWTBLcnpsOWZpZ0ZpZmlnUlg2RjZKNll2NG05ZVhId1RZbzRpM0dQa3ZYQmh1ZGZjeHEwTlhJVXo4aTFNUWM1a2N6RmtJdWRWUm9rVExrM3pEdmVhN2g3bG9j?oc=5"
+        "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave"
       ],
       "category": "Space",
       "rank": 15,
       "summary": null,
-      "title_tr": "Araştırmacılar, kendi süpernova patlamasına dayanmış bir yıldızı tespit etti",
+      "title_tr": "Tycho’nun süpernova kalıntısının genişlemesini gösteren 30 yıllık animasyon",
       "summary_tr": null
     },
     {
-      "title": "New data strengthens search for hypothetical planet beyond Neptune",
+      "title": "Chandra X‑ray Observatory reveals dust‑obscured features of a high‑mass X‑ray binary",
       "links": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUVVYnFVaXA0Y0F0VmtPWmxvbEN0YXdkTlNKd3hIMlJEWWRrYkZtUVhBdDgwSTFzZnMxRGQxS0w5bGNkbldBbGZnQkNmNjM0RjNJa0pqUzVwR1NrenBUMlhDRWxVbVpJY2lCRkNjdWl2RnNKZDVnaWx1MUxRWUlJdHVWVHB6dlpPTndFZE1CVGMyUkoyUy1yZ255cTcxdnE0b1laNnludW1GbFlBalVuR0xDWEVXREIxNS1wVDZzMnhJbDQ?oc=5"
+        "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary"
       ],
       "category": "Space",
       "rank": 16,
       "summary": null,
-      "title_tr": "Yeni veriler, Neptün’ün ötesinde yer aldığı varsayılan gezegenin araştırmalarını güçlendiriyor",
+      "title_tr": "Chandra X-ışını Gözlemevi, yüksek kütleli bir X-ışını ikili sisteminin tozla örtülü özelliklerini ortaya çıkarıyor",
       "summary_tr": null
     },
     {
-      "title": "Scientists explore potential for life on icy solar‑system moons such as Europa",
+      "title": "Report on the collapse of the Arecibo radio telescope in 2020",
       "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOF8tbnNLdkF4cWE4TWo4Rl81WC1aeWkyNll1WmFLRVBGdkVua1p6VXI1LVNYNE9WLUFhbnc3R05BN2VzZ0JCWjNxWWNTb2g1SVpGdnY4UVN5bl95ZElnUllGWmpCV295WVFPUUdqZHNSeC1Gdmt0WWxRUGVGNXI4a2dXQzAwWFRQVWNYTEJyTDl5dzZKck16dDAza2x5NDJjM0ZmUG01T2pzeGNkOENycHE1VG1wb1BzN05pWg?oc=5"
+        "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-1-2020-the-arecibo-telescope-collapses/"
       ],
       "category": "Space",
       "rank": 17,
       "summary": null,
-      "title_tr": "Bilim insanları, Europa gibi buzlu Güneş Sistemi uydularında yaşam olasılığını araştırıyor",
+      "title_tr": "2020 Yılında Arecibo Radyo Teleskobunun Çöküşüne İlişkin Rapor",
       "summary_tr": null
     },
     {
-      "title": "APOD features November 30 supermoon preceding a star cluster",
+      "title": "Detailed observations of a centuries‑old supernova remnant that survived",
       "links": [
-        "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+        "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
       ],
       "category": "Space",
       "rank": 18,
       "summary": null,
-      "title_tr": "APOD, bir yıldız kümesinin önünde görünen 30 Kasım’daki süper ayı öne çıkarıyor",
+      "title_tr": "Yüzyıllar öncesine dayanan ve günümüze kadar varlığını sürdüren bir süpernova kalıntısına ilişkin ayrıntılı gözlemler",
       "summary_tr": null
     },
     {
-      "title": "Scientists debate official time standard for the Moon",
+      "title": "Hubble captures colorful dense star field in galactic bulge region",
       "links": [
-        "https://www.nature.com/articles/d41586-026-03889-0"
+        "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
       ],
       "category": "Space",
       "rank": 19,
       "summary": null,
-      "title_tr": "Bilim insanları, Ay için resmi zaman standardı konusunda tartışıyor",
+      "title_tr": "Hubble, galaktik şişkinlik bölgesindeki renkli ve yoğun yıldız kümesini görüntüledi",
       "summary_tr": null
     },
     {
-      "title": "Launch schedule preview: Falcon 9 and Chinese rockets set for a quiet week",
+      "title": "Study of company website visibility for space‑industry exhibitors on mobile devices",
       "links": [
-        "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/"
+        "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/"
       ],
       "category": "Space",
       "rank": 20,
       "summary": null,
-      "title_tr": "Fırlatma takvimi ön izlemesi: Falcon 9 ve Çin roketleri sakin bir hafta geçirecek",
+      "title_tr": "Uzay sektörü katılımcılarının şirket web sitelerinin mobil cihazlarda görünürlüğüne ilişkin araştırma",
       "summary_tr": null
     },
     {
-      "title": "1954 meteorite strike injures Ann Hodges, the first recorded human injury from a meteorite",
+      "title": "Planetary Society announces winners of 2026 space‑science voting poll",
       "links": [
-        "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-30-1954-the-first-known-human-injury-via-a-meteorite/"
+        "https://www.planetary.org/articles/best-of-2026-winners"
       ],
       "category": "Space",
       "rank": 21,
       "summary": null,
-      "title_tr": "1954’teki göktaşı çarpması sonucu Ann Hodges yaralandı; bu, bir göktaşından kaynaklanan ve kayıtlara geçen ilk insan yaralanmasıydı",
+      "title_tr": "Planetary Society, 2026 uzay bilimi oylama anketinin kazananlarını açıkladı",
       "summary_tr": null
     },
     {
-      "title": "Celestial events in Leo on November 30: Moon, Venus and bright stars",
+      "title": "Emergence of astrosociology examining archaeology's role in analog astronaut missions",
       "links": [
-        "https://www.astronomy.com/observing/the-sky-today-monday-november-30-2026/"
+        "https://www.universetoday.com/articles/the-rise-of-astrosociology-how-can-archaeology-and-inform-analog-astronaut-missions"
       ],
       "category": "Space",
       "rank": 22,
       "summary": null,
-      "title_tr": "30 Kasım'da Aslan burcundaki gök olayları: Ay, Venüs ve parlak yıldızlar",
+      "title_tr": "Arkeolojinin analog astronot görevlerindeki rolünü inceleyen astrososyolojinin ortaya çıkışı",
       "summary_tr": null
     },
     {
-      "title": "Freeze‑dried poutine to be sent to the International Space Station",
+      "title": "Astronomical event: asteroid Pallas reaches stationary point this week",
       "links": [
-        "https://phys.org/news/2026-11-dried-poutine-international-space-station.html"
+        "https://www.astronomy.com/observing/the-sky-today-tuesday-december-1-2026/"
       ],
       "category": "Space",
       "rank": 23,
       "summary": null,
-      "title_tr": "Dondurularak kurutulmuş poutine, Uluslararası Uzay İstasyonu’na gönderilecek",
+      "title_tr": "Göksel olay: Pallas asteroidi bu hafta durma noktasına ulaşıyor",
       "summary_tr": null
     },
     {
-      "title": "Milky Way viewed above the Austrian Alps",
+      "title": "UK investigates suspected AI‑assisted cyberattack on pensions department",
       "links": [
-        "https://www.astronomy.com/picture-of-the-day/photo/alpine-glow/"
-      ],
-      "category": "Space",
-      "rank": 24,
-      "summary": null,
-      "title_tr": "Avusturya Alpleri'nin üzerinden görülen Samanyolu",
-      "summary_tr": null
-    },
-    {
-      "title": "Rise of a right‑wing coalition in Spain following snap elections",
-      "links": [
-        "https://www.atlanticcouncil.org/dispatches/what-a-right-wing-coalition-would-really-mean-for-spain/",
-        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX0RQT2hvYzktcDk5U0l6TFI4ZDlVYnNuM3JaM3h3bmk4SVFLenlidGprUDBNTzVmd1hmTlJaNS1kemxZVkVibTJXOTdvc3IwMTFCUXJONUZ6X1k1S2hoLXpxT0lCMFdaZkhfb1lFQi15WkRpSFBqNXREMFZqMWdLSjRkMnlvOWxoZUUxX0hVN1VYWWR6LV9iMl9VN3RpZmNzZVppYnNBcmF6WUZINjBCMHNpaW1wLUtfcEFDbVVPVTNKdmxzUXVFOEM4cHQ0c3Rj?oc=5"
+        "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
       ],
       "category": "Geopolitics",
       "rank": 1,
-      "summary": "The page describing the rise of a right-wing coalition in Spain following snap elections could not be accessed, returning a 404 error instead of the intended content. The missing article presumably analyzed the political implications of the coalition's emergence after the elections.",
-      "title_tr": "Erken seçimlerin ardından İspanya’da sağ koalisyonun yükselişi",
-      "summary_tr": "İspanya'daki erken seçimlerin ardından sağcı bir koalisyonun yükselişini anlatan sayfaya erişilemedi ve içerik yerine 404 hatası döndü. Eksik makalenin, seçimler sonrası oluşan koalisyonun siyasi sonuçlarını irdelemesi beklenmekteydi."
+      "summary": "The UK’s Department for Work and Pensions (DWP) suffered a suspected AI-assisted cyberattack on November 26, prompting the suspension of public-facing services to prevent potential data exposure. Officials confirmed it as a deliberate and malicious attempt to breach systems handling welfare, pensions, and child maintenance, though no personal data loss has been uncovered. Investigations by the National Cyber Security Center and Government Cyber Coordination Center are ongoing, with assurances that benefit payments continued without disruption. Authorities warned the public to stay vigilant against scams and phishing attempts.",
+      "title_tr": "İngiltere, emeklilik dairesine yönelik yapay zeka destekli olduğu şüphelenilen siber saldırıyı soruşturuyor",
+      "summary_tr": "İngiltere’nin Çalışma ve Emeklilik Bakanlığı (DWP), 26 Kasım’da kişisel verilerin olası sızdırılmasını önlemek amacıyla kamuya açık hizmetlerini askıya aldı. Bakanlık yetkilileri, emeklilik, sosyal yardım ve çocuk bakımı politikalarını yöneten sistemlerine yapılan saldırının kasıtlı ve zararlı olduğunu doğruladı; ancak herhangi bir veri kaybı tespit edilmedi. Ulusal Siber Güvenlik Merkezi ve Hükümet Siber Koordinasyon Merkezi tarafından yürütülen araştırmalar devam ederken, devlet yardımlarının ödemelerinin kesintiye uğramadığı bildirildi. Yetkililer ayrıca vatandaşları dolandırıcılık ve kimlik avı girişimlerine karşı dikkatli olmaları konusunda uyardı."
     },
     {
-      "title": "Estonia closes its border with Russia over security concerns",
+      "title": "Canada reports AI‑driven breach of its export‑control system",
       "links": [
-        "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-        "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-xml-mrss"
+        "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
       ],
       "category": "Geopolitics",
       "rank": 2,
-      "summary": "Estonia has announced it will close its road and pedestrian border crossings with Russia for at least six months citing national security concerns amid ongoing tensions linked to the war in Ukraine. The move follows an alleged attempted arson attack on a defense company in Estonia and broader accusations against Russia’s military intelligence agency (GRU) for hostile activities. While Russia condemns the closure, many families on both sides of the border, particularly around the city of Narva, face difficult decisions about relocation. Neighbouring Baltic states have not yet followed suit, raising debates about regional security measures and logistical implications for border communities.",
-      "title_tr": "Estonya, güvenlik endişeleri nedeniyle Rusya ile olan sınırını kapattı",
-      "summary_tr": "Estonya, Rusya ile olan kara ve yaya sınır geçişlerini en az altı ay süreyle kapatma kararı aldı ve bu adımı Ukrayna’daki savaşa ilişkin ulusal güvenlik endişeleriyle gerekçelendirdi. Estonya’nın bu kararının ardındaki gerekçe, ülkesindeki bir savunma şirketine yönelik iddia edilen kundaklama girişimi ve Rusya’nın askeri istihbarat teşkilatı (GRU) tarafından gerçekleştirildiği öne sürülen düşmanca faaliyetlerdir. Rusya bu kapanmaya karşı çıksa da, Narva gibi sınır bölgelerinde yaşayan ve her iki ülke arasında güçlü bağları bulunan aileler, taşınma konusunda zorlu kararlarla karşı karşıya kalıyor. Komşu Baltık ülkeleri ise bu adımı henüz takip etmeyerek bölge güvenliği ve sınır topluluklarının lojistik ihtiyaçları üzerine tartışmalar başlatıyor."
+      "summary": "Canada’s federal government shut down its New Export Controls Online (NEXCOL) portal on November 25 after malicious actors breached it using AI-powered tools, marking one of the first publicly acknowledged incidents of AI-assisted cyber intrusions against a national system. Global Affairs Canada (GAC) detected the attack during a broader wave of AI-driven threat activity in government networks, temporarily taking NEXCOL offline before restoring services on November 28. While the government confirmed the breach’s use of AI tools, it has not disclosed whether sensitive data was stolen or identified the threat actors. The incident aligns with growing intelligence warnings from North American and European agencies about escalating AI-driven cyber threats targeting critical infrastructure and government systems.",
+      "title_tr": "Kanada, ihracat kontrol sisteminde yapay zeka kaynaklı bir güvenlik ihlali yaşandığını bildirdi",
+      "summary_tr": "Kanada federal hükûmeti, casus aktörlerin yapay zekâ destekli araçlar kullanarak sistemi ihlal etmesinin ardından, 25 Kasım'da Yeni İhracat Kontrolleri Çevrimiçi (NEXCOL) portalını kapattı ve bu, ulusal bir sistemin ilk kez kamuoyunca kabul edilen yapay zekâ destekli siber saldırılarına maruz kalması oldu. Global Affairs Canada (GAC), bu saldırıyı hükûmet ağlarındaki daha geniş bir yapay zekâ destekli tehdit faaliyeti dalgası sırasında tespit etti ve hizmetleri 28 Kasım'da tekrar başlatmadan önce NEXCOL'i geçici olarak devre dışı bıraktı. Hükûmet, yapay zekâ araçlarının kullanımını doğrulasa da, hassas verilerin çalınıp çalınmadığını açıklamadı ya da tehdit aktörlerini tanımlamadı. Bu olay, Kuzey Amerika ve Avrupa kurumlarından, kritik altyapı ve hükûmet sistemlerini hedef alan artan yapay zekâ destekli siber tehditler konusunda artmakta olan istihbarat uyarılarıyla örtüşüyor."
     },
     {
-      "title": "China proposes export restrictions that could limit US access to robotics components",
+      "title": "Pro‑Iran group develops platform targeting US water‑treatment control systems",
       "links": [
-        "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"
       ],
       "category": "Geopolitics",
       "rank": 3,
-      "summary": "China's Ministry of Commerce announced export restrictions on robotics hardware and software, effective December 29, 2026, citing national security concerns. The rules cover advanced legged, wheeled, and robotic components like integrated joints, along with related software such as AI training and control systems, requiring government licenses for exports. This move could disrupt US firms like Tesla, which rely on Chinese robotics components for projects like the Optimus humanoid robot. Analysts warn China's dominance in robotics supply chains grants it significant geoeconomic leverage that could hinder American innovation. The policy follows recent US restrictions on advanced AI chip technology and robot imports, escalating the ongoing tech control rivalry.",
-      "title_tr": "Çin, ABD’nin robotik bileşenlerine erişimini kısıtlayabilecek ihracat kısıtlamaları öneriyor",
-      "summary_tr": "Çin Ticaret Bakanlığı, ulusal güvenlik gerekçelerini gerekçe göstererek, 29 Aralık 2026 tarihinden itibaren geçerli olmak üzere robotik donanım ve yazılımlarının ihracatına kısıtlamalar getirdi. Kurallar, gelişmiş bacaklı, tekerlekli ve robotik bileşenler ile entegre eklemler gibi parçaları, ayrıca yapay zeka eğitimi ve kontrol sistemleri gibi ilgili yazılımları kapsıyor ve ihracat için hükümet onayı zorunlu kılıyor. Bu adım, Tesla gibi firma ve Optimus insansı robot projesi için Çinli robotik bileşenlerine bağımlı ABD firmalarını aksaklığa uğratabilir. Analistler, Çin'in robotik tedarik zincirlerindeki hakimiyetinin, ABD inovasyonunu engelleyebilecek önemli jeoekonomik bir avantaj sağladığını belirtiyor. Politika, ABD'nin ileri yapay zeka çip teknolojisi ve robot ithalatına yönelik kısıtlamalarına karşılık olarak gelirken, teknoloji kontrollerine yönelik devam eden mücadelenin tırmanmasına neden oluyor."
+      "summary": "A pro-Iran cyber-threat group identified as CyberAv3ngers (also tracked as TGR-STA-1128 or Storm-0784) has spent 18 months building an attack platform targeting US water-treatment control systems. The adversary transitioned from simple defacements to actively manipulating programmable logic controllers (PLCs) from multiple vendors, posing a more severe threat to critical infrastructure. The campaign involved incremental infrastructure expansions and sophisticated tools like OPC-UA servers and SCADA gateways. Security experts warn this evolution signifies a persistent, advanced threat that requires stronger defenses beyond perimeter security.",
+      "title_tr": "İran yanlısı bir grup, ABD’nin su arıtma kontrol sistemlerini hedef alan bir platform geliştirdi",
+      "summary_tr": "İran yanlısı bir siber tehdit grubu olan CyberAv3ngers (ayrıca TGR-STA-1128 veya Storm-0784 olarak da izlenen), ABD su arıtma kontrol sistemlerini hedef alan bir saldırı platformu geliştirmek için 18 ay harcamıştır. Saldırgan, basit deformasyonlardan çok daha ileri düzeyde, birden fazla satıcıdan programlanabilir lojik denetleyicileri (PLC'ler) aktif olarak manipüle etmeye geçmiştir ve bu durum önemli altyapılar için daha ciddi bir tehdit oluşturmaktadır. Kampanya, artırılmış altyapı genişletmeleri ve OPC-UA sunucuları ile SCADA ağ geçitleri gibi sofistike araçları içermiştir. Güvenlik uzmanları, bu evrimin kalıcı ve gelişmiş bir tehdidi temsil ettiğine ve çevre güvenliği ötesinde daha güçlü savunmalar gerektirdiğine dikkat çekmektedir."
     },
     {
-      "title": "Former Philippine president Duterte pleads not guilty as crimes‑against‑humanity trial begins",
+      "title": "Regional conflicts reshape Saudi Arabia’s northern and southern borders",
       "links": [
-        "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+        "https://geopoliticalfutures.com/saudi-arabias-changing-northern-and-southern-flanks/"
       ],
       "category": "Geopolitics",
       "rank": 4,
       "summary": null,
-      "title_tr": "İnsanlığa karşı suç davası başlarken, Filipinler’in eski cumhurbaşkanı Duterte suçsuz olduğunu iddia etti",
+      "title_tr": "Bölgesel çatışmalar, Suudi Arabistan’ın kuzey ve güney sınırlarını yeniden şekillendiriyor",
       "summary_tr": null
     },
     {
-      "title": "Report on Ukrainian forces breaching Russian defenses in an underground operation",
+      "title": "UN chief condemns West Bank church attacks; Ebola vaccine trial begins; Yemen water crisis escalates",
       "links": [
-        "https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/"
+        "https://news.un.org/feed/view/en/story/2026/12/1168914"
       ],
       "category": "Geopolitics",
       "rank": 5,
       "summary": null,
-      "title_tr": "Ukrayna güçlerinin bir yeraltı operasyonu kapsamında Rus savunma hatlarını aşmasına ilişkin rapor",
+      "title_tr": "BM Genel Sekreteri Batı Şeria’daki kilise saldırılarını kınadı; Ebola aşısı denemeleri başladı; Yemen’deki su krizi şiddetleniyor",
       "summary_tr": null
     },
     {
-      "title": "Papua New Guinea prepares to vote on Bougainville independence referendum",
+      "title": "Haiti reaches record 1.5 million internally displaced, IOM reports",
       "links": [
-        "https://thediplomat.com/2026/12/png-set-to-vote-on-bougainvilles-independence-referendum/"
+        "https://news.un.org/feed/view/en/story/2026/12/1168907"
       ],
       "category": "Geopolitics",
       "rank": 6,
       "summary": null,
-      "title_tr": "Papua Yeni Gine, Bougainville bağımsızlık referandumu için oylamaya hazırlanıyor",
+      "title_tr": "IOM’un raporuna göre Haiti’de ülke içinde yerinden edilmiş kişi sayısı 1,5 milyon ile rekor seviyeye ulaştı",
       "summary_tr": null
     },
     {
-      "title": "Trump‑linked startup seeks $15 billion Pentagon loan for defense factories",
+      "title": "NATO Arctic rapid‑response unit conducts inaugural exercises with Finnish forces",
       "links": [
-        "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/"
+        "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+        "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/"
       ],
       "category": "Geopolitics",
       "rank": 7,
       "summary": null,
-      "title_tr": "Trump ile bağlantılı bir girişim, savunma fabrikaları için Pentagon’dan 15 milyar dolarlık kredi talep ediyor",
+      "title_tr": "NATO Arktik Hızlı Müdahale Birimi, Fin kuvvetleriyle ilk tatbikatlarını gerçekleştirdi",
       "summary_tr": null
     },
     {
-      "title": "Supreme Court hearing may reshape state authority over semi‑automatic weapons",
+      "title": "Nvidia CEO Jensen Huang questioned by US lawmakers during conference",
       "links": [
-        "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
+        "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
       ],
       "category": "Geopolitics",
       "rank": 8,
       "summary": null,
-      "title_tr": "Yargıtay’daki duruşma, yarı otomatik silahlar üzerindeki eyalet yetkisini yeniden şekillendirebilir",
+      "title_tr": "Nvidia CEO’su Jensen Huang, konferans sırasında ABD’li milletvekilleri tarafından sorguya çekildi",
       "summary_tr": null
     },
     {
-      "title": "Vox’s repatriation plan may strain PP coalition negotiations in Spain",
+      "title": "China welcomes North Korean leader Kim Jong Un to strengthen bilateral ties",
       "links": [
-        "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
-        "https://www.france24.com/en/vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says"
+        "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/"
       ],
       "category": "Geopolitics",
       "rank": 9,
       "summary": null,
-      "title_tr": "Vox’un geri dönüş planı, İspanya’daki PP koalisyon müzakerelerini zorlayabilir",
+      "title_tr": "Çin, ikili ilişkileri güçlendirmek amacıyla Kuzey Kore lideri Kim Jong Un’u ağırlıyor",
       "summary_tr": null
     },
     {
-      "title": "FCC chair rejects court ruling and continues actions against TV broadcasters",
+      "title": "Canada and India deepen strategic partnership",
       "links": [
-        "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/"
+        "https://thediplomat.com/2026/12/is-canada-indias-new-best-friend/"
       ],
       "category": "Geopolitics",
       "rank": 10,
       "summary": null,
-      "title_tr": "FCC başkanı mahkeme kararını reddetti ve televizyon yayıncılarına yönelik önlemlerini sürdürüyor",
+      "title_tr": "Kanada ve Hindistan stratejik ortaklıklarını derinleştiriyor",
       "summary_tr": null
     },
     {
-      "title": "Congress pressures Nvidia CEO to release transcript of Trump meeting",
+      "title": "Uzbekistan’s climate diplomacy evolves ahead of COP31",
       "links": [
-        "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+        "https://thediplomat.com/2026/12/from-%d1%81op28-to-%d1%81op31-how-h%d0%b0s-uzbekist%d0%b0ns-clim%d0%b0te-diplom%d0%b0%d1%81y-ch%d0%b0nged/"
       ],
       "category": "Geopolitics",
       "rank": 11,
       "summary": null,
-      "title_tr": "Kongre, Nvidia CEO’suna Trump ile yapılan görüşmenin tutanaklarını yayınlaması için baskı yapıyor",
+      "title_tr": "COP31 öncesinde Özbekistan’ın iklim diplomasisi gelişiyor",
       "summary_tr": null
     },
     {
-      "title": "Nvidia implements GPU tracking to curb Chinese chip smuggling",
+      "title": "U.S. policymakers consider tariffs as tool for workers’ rights",
       "links": [
-        "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+        "https://thediplomat.com/2026/12/in-the-us-debate-on-tariffs-workers-rights-would-like-a-word/"
       ],
       "category": "Geopolitics",
       "rank": 12,
       "summary": null,
-      "title_tr": "Nvidia, Çin menşeli yonga kaçakçılığını önlemek için GPU izleme sistemini devreye soktu",
+      "title_tr": "ABD’li politika yapıcılar, gümrük vergilerini işçi hakları için bir araç olarak görüyor",
       "summary_tr": null
     },
     {
-      "title": "New Israeli government seen as chance for policy reset, UNRWA chief says",
+      "title": "India’s delimitation bill passes after parliamentary hurdle",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
       ],
       "category": "Geopolitics",
       "rank": 13,
       "summary": null,
-      "title_tr": "UNRWA Başkanı: Yeni İsrail hükümeti, politika değişikliği için bir fırsat olarak görülüyor",
+      "title_tr": "Hindistan’ın sınır belirleme tasarısı, parlamentodaki engeli aşarak kabul edildi",
       "summary_tr": null
     },
     {
-      "title": "Kushner interview raises doubts about US approach to Russia‑Ukraine negotiations",
+      "title": "Australia and Solomon Islands sign security pact, ending China agreement",
       "links": [
-        "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/"
+        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
       ],
       "category": "Geopolitics",
       "rank": 14,
       "summary": null,
-      "title_tr": "Kushner’in röportajı, ABD’nin Rusya-Ukrayna müzakerelerine yönelik yaklaşımı konusunda şüpheler uyandırıyor",
+      "title_tr": "Avustralya ve Solomon Adaları bir güvenlik anlaşması imzalayarak Çin ile olan anlaşmayı sonlandırdı",
       "summary_tr": null
     },
     {
-      "title": "IMF paper cites CBDC tracker in review of countries developing digital currencies",
+      "title": "U.S. Navy reports critical shortage of pilots and flight officers",
       "links": [
-        "https://www.atlanticcouncil.org/insight-impact/in-the-news/cbdc-tracker-cited-in-imf-policy-paper-on-which-countries-are-developing-digital-currencies/"
+        "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/"
       ],
       "category": "Geopolitics",
       "rank": 15,
       "summary": null,
-      "title_tr": "IMF raporu, dijital para birimleri geliştiren ülkeleri ele alırken CBDC izleme sistemine atıfta bulunuyor",
+      "title_tr": "ABD Donanması, pilot ve uçuş subaylarında ciddi bir eksiklik olduğunu bildirdi",
       "summary_tr": null
     },
     {
-      "title": "Report on Russia’s use of western prisoners as leverage in Ukraine conflict",
+      "title": "US Army’s new 120 mm tank shell faces severe production delays",
       "links": [
-        "https://www.foreignaffairs.com/russia/putins-new-hostage-bank"
+        "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/"
       ],
       "category": "Geopolitics",
       "rank": 16,
       "summary": null,
-      "title_tr": "Rusya’nın Ukrayna çatışmasında Batılı esirleri koz olarak kullanmasına ilişkin rapor",
+      "title_tr": "ABD Ordusu’nun yeni 120 mm’lik tank mermisi, ciddi üretim gecikmeleriyle karşı karşıya",
       "summary_tr": null
     },
     {
-      "title": "Analysis of why Saudi Arabia struggles to defend itself militarily",
+      "title": "Efforts to locate 250,000 missing persons in Syria critical for peace",
       "links": [
-        "https://www.foreignaffairs.com/united-states/why-saudi-arabia-cant-defend-itself"
+        "https://news.un.org/feed/view/en/story/2026/12/1168908"
       ],
       "category": "Geopolitics",
       "rank": 17,
       "summary": null,
-      "title_tr": "Suudi Arabistan’ın askeri açıdan kendini savunmakta neden zorlandığının analizi",
+      "title_tr": "Suriye’de kayıp 250.000 kişinin yerinin tespit edilmesine yönelik çabalar, barış açısından hayati önem taşıyor",
       "summary_tr": null
     },
     {
-      "title": "Strategy for US to collaborate with small powers to counter China’s influence",
+      "title": "UN rights chief calls on Israel to allow displaced Lebanese to return",
       "links": [
-        "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/"
+        "https://news.un.org/feed/view/en/story/2026/12/1168906"
       ],
       "category": "Geopolitics",
       "rank": 18,
       "summary": null,
-      "title_tr": "ABD’nin Çin’in etkisine karşı koymak için küçük güçlerle işbirliği yapma stratejisi",
+      "title_tr": "BM İnsan Hakları Yüksek Komiseri, İsrail’e yerinden edilmiş Lübnanlıların geri dönmesine izin vermesi çağrısında bulundu",
       "summary_tr": null
     },
     {
-      "title": "Kremlin’s casualty figures and continued budgeting for the war",
+      "title": "Trump meets Azerbaijani leader Aliyev, signs removal of long‑standing sanctions",
       "links": [
-        "https://foreignpolicy.com/2026/11/30/russia-ukraine-war-putin-deaths-casualties-budget-defense-spending/"
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVnNsdnU4VXoteWJPcDFKbzNhWjZXNDItZzdUSVRSVDMzM19MOTdjcXRFVjBxRlhEM3hSSFBtRU9VWDY1bXV4VFF5V0lWNlEzcHNubE53akIyMUY5THdUbzZnX0RXclBKQ29teGZJMWs4NExhVm10UkhsSXZnR3hieVBBT2x0bktMZVUtU183QWc2WDkzTHZLU3VEUlFFZlljWDJjNzJ4UTJENUplVzI0T29WbUVMZTY0QWF6UkNqTUh5XzFHQjZEcHVJcEtaM0xXSk51Zkg4aWNQVHJ6?oc=5"
       ],
       "category": "Geopolitics",
       "rank": 19,
       "summary": null,
-      "title_tr": "Kremlin’in zayiat rakamları ve savaş için devam eden bütçe ayırma çalışmaları",
+      "title_tr": "Trump, Azerbaycan lideri Aliyev ile bir araya geldi ve uzun süredir devam eden yaptırımların kaldırılmasına ilişkin anlaşmayı imzaladı",
       "summary_tr": null
     },
     {
-      "title": "Kim Jong‑un scheduled to visit China; Niger imposes sanctions on Chinese firm",
+      "title": "Greece prepares to close asylum applications amid Crete migrant crisis",
       "links": [
-        "https://geopoliticalfutures.com/daily-memo-kim-to-travel-to-china-niger-imposes-sanctions-on-chinese-firm/"
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGwxZ2tHeGthYnVhX3BKU2JkNVFCeVRldFZGWUN4bU9vVmNMbnk3WHBMMmtjOHNwZDE5Y09GOUhqemVkYmNPTTVpdU5TeF9yNWJUUzUyLS1meXIzRHpNeWhCVzZHcXhiZDFrTU9Sbm9RV2xhbWl6bG9MeWR5MGNaVVhZYTVNTmNVRlJOVlF5cEk3dEpNMW00c1pmV1dlc296bERfQjR3RUN4a1QtVDV0YlBqczF5akd5c01Wa2lVQWNhN0hXV2hXZzZYYw?oc=5"
       ],
       "category": "Geopolitics",
       "rank": 20,
       "summary": null,
-      "title_tr": "Kim Jong-un’un Çin’i ziyaret etmesi planlanıyor; Nijer, Çinli bir şirkete yaptırım uyguladı",
+      "title_tr": "Yunanistan, Girit’teki göçmen krizi nedeniyle sığınma başvurularını durdurmaya hazırlanıyor",
       "summary_tr": null
     },
     {
-      "title": "Analysis of the domestic and international personas of President Zelenskyy",
+      "title": "Canadian officials warn of rising AI‑enabled threats to government networks",
       "links": [
-        "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys/"
+        "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks"
       ],
       "category": "Geopolitics",
       "rank": 21,
       "summary": null,
-      "title_tr": "Başkan Zelenskyy’nin yurt içi ve yurt dışı imajının analizi",
+      "title_tr": "Kanadalı yetkililer, devlet ağlarına yönelik yapay zeka destekli tehditlerin artması konusunda uyarıda bulunuyor",
       "summary_tr": null
     },
     {
-      "title": "India integrates BrahMos missiles into Philippines‑U.S. joint exercises",
+      "title": "Commentary on the limited impact of removing Iranian regime leaders",
       "links": [
-        "https://thediplomat.com/2026/12/cultivating-indian-army-navy-jointness-on-the-philippine-archipelago/"
+        "https://www.foreignaffairs.com/iran/irans-dispensable-leaders"
       ],
       "category": "Geopolitics",
       "rank": 22,
       "summary": null,
-      "title_tr": "Hindistan, BrahMos füzelerini Filipinler-ABD ortak tatbikatlarına dahil etti",
+      "title_tr": "İran rejimi liderlerinin ortadan kaldırılmasının sınırlı etkisine ilişkin yorum",
       "summary_tr": null
     },
     {
-      "title": "China's outbound investment regulations challenge Europe's industrial strategy",
+      "title": "Examination of Xi Jinping’s recurring political purges",
       "links": [
-        "https://thediplomat.com/2026/12/chinas-new-outbound-investment-rules-put-europes-industrial-strategy-to-the-test/"
+        "https://foreignpolicy.com/2026/12/01/china-xi-jinping-purge-chen-jining-ccp-politburo-paranoia/"
       ],
       "category": "Geopolitics",
       "rank": 23,
       "summary": null,
-      "title_tr": "Çin’in yurtdışı yatırım düzenlemeleri, Avrupa’nın sanayi stratejisini zorluyor",
+      "title_tr": "Xi Jinping’in tekrarlanan siyasi tasfiyelerinin incelenmesi",
       "summary_tr": null
     },
     {
-      "title": "Taiwan urged to develop drone capabilities ahead of potential conflict",
+      "title": "Kosovo detains two suspects in war crimes case, provoking Serbia",
       "links": [
-        "https://thediplomat.com/2026/12/taiwan-needs-to-build-its-drone-arsenal-before-a-war-starts/"
+        "https://balkaninsight.com/2026/12/01/kosovo-arrests-two-for-alleged-war-crimes-against-civilians/btj/"
       ],
       "category": "Geopolitics",
       "rank": 24,
       "summary": null,
-      "title_tr": "Tayvan’dan olası bir çatışma öncesinde insansız hava aracı kapasitesini geliştirmesi istendi",
+      "title_tr": "Kosova, savaş suçları davasıyla ilgili iki şüpheliyi gözaltına aldı; bu durum Sırbistan’ı kışkırttı",
       "summary_tr": null
     },
     {
-      "title": "Uzbekistan enacts first independent mobilization legislation",
+      "title": "Russia‑sanctioned cultural diplomat accredited in Bosnia",
       "links": [
-        "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
+        "https://balkaninsight.com/2026/12/01/official-from-sanctioned-russian-cultural-agency-accredited-as-diplomat-in-bosnia/bi/"
       ],
       "category": "Geopolitics",
       "rank": 25,
       "summary": null,
-      "title_tr": "Özbekistan, ilk bağımsız seferberlik yasasını yürürlüğe koydu",
+      "title_tr": "Rusya’nın yaptırım uyguladığı, Bosna’da akredite edilmiş kültür diplomatı",
       "summary_tr": null
     },
     {
-      "title": "Far‑right parties increase influence within European Parliament",
+      "title": "Montenegro president cautions minimum‑wage raise could spur inflation",
       "links": [
-        "https://balkaninsight.com/2026/11/30/in-europes-parliament-far-right-parties-collaborate-to-boost-influence/rd/"
+        "https://balkaninsight.com/2026/12/01/montenegrin-president-warns-wage-hike-plan-will-fuel-inflation-and-debt/bi/"
       ],
       "category": "Geopolitics",
       "rank": 26,
       "summary": null,
-      "title_tr": "Aşırı sağ partiler, Avrupa Parlamentosu’ndaki etkilerini artırıyor",
+      "title_tr": "Karadağ Cumhurbaşkanı, asgari ücret artışının enflasyonu tetikleyebileceği konusunda uyarıda bulundu",
       "summary_tr": null
     },
     {
-      "title": "Calls for using Russian assets to support Ukraine defense intensify",
+      "title": "Igor Dodik nominated as prime minister‑designate of Republika Srpska",
       "links": [
-        "https://www.project-syndicate.org/commentary/europe-should-fund-ukraine-with-russian-assets-by-andrew-kosenko-and-joseph-e-stiglitz-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+        "https://balkaninsight.com/2026/12/01/the-heir-igor-dodik-seeks-the-premiership-of-republika-srpska/bi/"
       ],
       "category": "Geopolitics",
       "rank": 27,
       "summary": null,
-      "title_tr": "Ukrayna’nın savunmasını desteklemek için Rus varlıklarının kullanılmasına yönelik çağrılar yoğunlaşıyor",
+      "title_tr": "Igor Dodik, Sırp Cumhuriyeti’nin başbakan adayı olarak gösterildi",
       "summary_tr": null
     },
     {
-      "title": "Argument that taxing oligarchs alone cannot curb elite influence",
+      "title": "Overview of Spain’s foreign policy direction post‑Sánchez",
       "links": [
-        "https://www.project-syndicate.org/commentary/economic-policy-must-preempt-oligarchy-not-chase-oligarchs-by-mariana-mazzucato-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+        "https://www.project-syndicate.org/commentary/new-spanish-government-must-recalibrate-foreign-policy-by-ana-palacio-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
       ],
       "category": "Geopolitics",
       "rank": 28,
       "summary": null,
-      "title_tr": "Sadece oligarklara vergi uygulamanın elitlerin etkisini azaltamayacağına dair argüman",
+      "title_tr": "Sánchez sonrası İspanya’nın dış politika yönelimine genel bakış",
       "summary_tr": null
     },
     {
-      "title": "US aircraft destroys Iranian unmanned surface vessel targeting magnetic mines",
+      "title": "Report questions alleged 20% reduction of U.S. generals",
       "links": [
-        "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
+        "https://www.defenseone.com/policy/2026/12/defense-department-really-cutting-20-its-generals/417493/"
       ],
       "category": "Geopolitics",
       "rank": 29,
       "summary": null,
-      "title_tr": "ABD uçağı, manyetik mayınları hedef alan İran'a ait insansız su üstü aracını imha etti",
+      "title_tr": "Raporda, ABD’li generallerin sayısında iddia edilen %20’lik azalma sorgulanıyor",
       "summary_tr": null
     },
     {
-      "title": "World’s first global defence bank officially launched in Luxembourg",
+      "title": "U.S. security forces address unauthorized drone near RAF Lakenheath",
       "links": [
-        "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/"
+        "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/"
       ],
       "category": "Geopolitics",
       "rank": 30,
       "summary": null,
-      "title_tr": "Dünyanın ilk küresel savunma bankası Lüksemburg’da resmen faaliyete geçti",
+      "title_tr": "ABD güvenlik güçleri, RAF Lakenheath yakınlarında izinsiz bir insansız hava aracına müdahale etti",
       "summary_tr": null
     },
     {
-      "title": "Ukraine reports increased strikes on Russian missile systems",
+      "title": "Lebanese government action sparks crisis as Hezbollah supporters cause unrest in Beirut",
       "links": [
-        "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzFoeDNBZE04ZmRCeloxT0FfTHRzZ1pHb3ZLaWU5MEp2SEtxQVpaNlIyZ05HMTJOelVCMVE3VG9JX0tNNTNXbHUzMjhkYUdOaE5NY09lZEpxYjU2MWVVeTAza3R3anc3azVteDI1RVdVNWJvRXROVEo1ZVBJNF9KVFRvVHAweEFoZ20zM01ZUWhQUTlMMmlwZkRuR1ZrWEZjcGpFWlgwX3I5UG5nMFlLMA?oc=5"
       ],
       "category": "Geopolitics",
       "rank": 31,
       "summary": null,
-      "title_tr": "Ukrayna, Rus füze sistemlerine yönelik saldırıların arttığını bildirdi",
+      "title_tr": "Lübnan hükümetinin aldığı önlemler, Hizbullah destekçilerinin Beyrut’ta kargaşaya yol açmasıyla bir krize yol açtı",
       "summary_tr": null
     },
     {
-      "title": "Army audit reveals misuse of emergency contracting authority for billions",
+      "title": "Essay critiquing the concept of spheres of influence in current geopolitics",
       "links": [
-        "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/"
+        "https://www.foreignaffairs.com/united-states/spheres-influence-delusion"
       ],
       "category": "Geopolitics",
       "rank": 32,
       "summary": null,
-      "title_tr": "Ordu denetimi, milyarlarca tutarındaki acil durum ihale yetkilerinin kötüye kullanıldığını ortaya çıkardı",
+      "title_tr": "Günümüz jeopolitiğinde etki alanları kavramını eleştirel bir bakış açısıyla inceleyen makale",
       "summary_tr": null
     },
     {
-      "title": "First review of nuclear‑weapon‑ban treaty highlights growing risks",
+      "title": "Analysis of Republican ‘pro‑worker’ policy proposals",
       "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168903"
+        "https://www.project-syndicate.org/commentary/republicans-need-a-pro-worker-agenda-after-trump-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
       ],
       "category": "Geopolitics",
       "rank": 33,
       "summary": null,
-      "title_tr": "Nükleer Silahların Yasaklanması Anlaşması’na ilişkin ilk değerlendirme, artan riskleri ortaya koyuyor",
+      "title_tr": "Cumhuriyetçilerin ‘işçi yanlısı’ politika önerilerinin analizi",
       "summary_tr": null
     },
     {
-      "title": "UN Security Council notes first foreign troops cleared for Gaza deployment",
+      "title": "Analysis of how Turkey might use the Mecca defence pact for regional influence",
       "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168899"
-      ],
-      "category": "Geopolitics",
-      "rank": 34,
-      "summary": null,
-      "title_tr": "BM Güvenlik Konseyi, Gazze’ye konuşlandırılması için onay verilen ilk yabancı birlikleri kaydetti",
-      "summary_tr": null
-    },
-    {
-      "title": "WFP expands emergency food aid in southern Yemen as conflict widens",
-      "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168898"
-      ],
-      "category": "Geopolitics",
-      "rank": 35,
-      "summary": null,
-      "title_tr": "Çatışmanın yayılmasıyla birlikte WFP, Yemen’in güneyinde acil gıda yardımını genişletiyor",
-      "summary_tr": null
-    },
-    {
-      "title": "UN monitors risk of home confiscations for displaced Ukrainians in occupied areas",
-      "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168897"
-      ],
-      "category": "Geopolitics",
-      "rank": 36,
-      "summary": null,
-      "title_tr": "BM, işgal altındaki bölgelerdeki yerinden edilmiş Ukraynalılar için evlerine el konulma riskini izliyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Lebanon arrests former Syrian general wanted for crimes against humanity",
-      "links": [
-        "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
-      ],
-      "category": "Geopolitics",
-      "rank": 37,
-      "summary": null,
-      "title_tr": "Lübnan, insanlığa karşı suçlardan aranan eski Suriyeli generali gözaltına aldı",
-      "summary_tr": null
-    },
-    {
-      "title": "Researchers have long been central to espionage activities",
-      "links": [
-        "https://www.nature.com/articles/d41586-026-03771-z"
-      ],
-      "category": "Geopolitics",
-      "rank": 38,
-      "summary": null,
-      "title_tr": "Araştırmacılar, casusluk faaliyetlerinde uzun zamandır merkezi bir rol oynamaktadır",
-      "summary_tr": null
-    },
-    {
-      "title": "Prospects for a successful US‑EU digital policy dialogue",
-      "links": [
-        "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed/"
-      ],
-      "category": "Geopolitics",
-      "rank": 39,
-      "summary": null,
-      "title_tr": "ABD-AB arasında başarılı bir dijital politika diyaloğunun geleceği",
-      "summary_tr": null
-    },
-    {
-      "title": "Analysis of Trump’s personalized diplomacy at a three‑way summit",
-      "links": [
-        "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-limitations-of-trumps-personalized-diplomacy-at-3-way-summit/"
-      ],
-      "category": "Geopolitics",
-      "rank": 40,
-      "summary": null,
-      "title_tr": "Üçlü zirvede Trump’ın kişiselleştirilmiş diplomasisinin analizi",
-      "summary_tr": null
-    },
-    {
-      "title": "Discussion of persistent concerns about American global decline",
-      "links": [
-        "https://foreignpolicy.com/2026/11/30/america-decline-geopolitics-power-nixon-bush-clinton/"
-      ],
-      "category": "Geopolitics",
-      "rank": 41,
-      "summary": null,
-      "title_tr": "Amerika’nın küresel alandaki gerilemesine ilişkin süregelen endişelerin ele alınması",
-      "summary_tr": null
-    },
-    {
-      "title": "Post‑midterm outlook for U.S., Japan and South Korea shipbuilding cooperation",
-      "links": [
-        "https://thediplomat.com/2026/12/after-the-midterms-allied-shipbuilding-cooperation-faces-new-hurdles-and-opportunities/"
-      ],
-      "category": "Geopolitics",
-      "rank": 42,
-      "summary": null,
-      "title_tr": "ABD, Japonya ve Güney Kore arasında gemi inşası alanında orta vadeden sonraki işbirliği görünümü",
-      "summary_tr": null
-    },
-    {
-      "title": "Central Asian nations accelerate data‑center development, eyeing competition with Kazakhstan",
-      "links": [
-        "https://thediplomat.com/2026/12/beyond-kazakhstan-central-asias-race-for-data-centers-gathers-speed/"
-      ],
-      "category": "Geopolitics",
-      "rank": 43,
-      "summary": null,
-      "title_tr": "Orta Asya ülkeleri, Kazakistan ile rekabet hedefiyle veri merkezi geliştirme çalışmalarını hızlandırıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Police and protesters clash during Albania’s Independence Day celebrations",
-      "links": [
-        "https://balkaninsight.com/2026/11/30/violence-disrupts-albanias-independence-day-weekend-as-police-protesters-battle/bi/"
-      ],
-      "category": "Geopolitics",
-      "rank": 44,
-      "summary": null,
-      "title_tr": "Arnavutluk’un Bağımsızlık Günü kutlamaları sırasında polis ile protestocular arasında çatışma yaşandı",
-      "summary_tr": null
-    },
-    {
-      "title": "Polish think‑tank Ordo Iuris links to growth of Europe’s far right",
-      "links": [
-        "https://balkaninsight.com/2026/11/30/ordo-iuris-how-a-polish-institute-is-shaping-europes-far-right/rd/"
-      ],
-      "category": "Geopolitics",
-      "rank": 45,
-      "summary": null,
-      "title_tr": "Polonyalı düşünce kuruluşu Ordo Iuris, Avrupa’daki aşırı sağın yükselişiyle ilişkilendiriliyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Serbian intelligence service accused of spying on journalists and opposition",
-      "links": [
-        "https://balkaninsight.com/2026/11/30/crossing-a-line-serbias-spy-agency-exposed/bi/"
-      ],
-      "category": "Geopolitics",
-      "rank": 46,
-      "summary": null,
-      "title_tr": "Sırp istihbarat servisi, gazetecileri ve muhalefeti gözetlemekle suçlanıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Trump repeats claim of friendship with Putin amid Ukraine war",
-      "links": [
-        "https://www.project-syndicate.org/commentary/trump-putin-cannot-be-friends-because-of-propensity-to-destroy-by-timothy-snyder-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
-      ],
-      "category": "Geopolitics",
-      "rank": 47,
-      "summary": null,
-      "title_tr": "Trump, Ukrayna savaşı sürerken Putin ile dostluk iddiasını yineledi",
-      "summary_tr": null
-    },
-    {
-      "title": "Experts stress need for restored trust between US Congress and Pentagon",
-      "links": [
-        "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/"
-      ],
-      "category": "Geopolitics",
-      "rank": 48,
-      "summary": null,
-      "title_tr": "Uzmanlar, ABD Kongresi ile Pentagon arasında güvenin yeniden tesis edilmesi gerektiğini vurguluyor",
-      "summary_tr": null
-    },
-    {
-      "title": "DOT proposes eliminating mandatory stops for school buses and hazmat trucks at thousands of rail crossings",
-      "links": [
-        "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan"
-      ],
-      "category": "Geopolitics",
-      "rank": 49,
-      "summary": null,
-      "title_tr": "DOT, binlerce demiryolu geçidinde okul otobüsleri ve tehlikeli madde taşıyan kamyonlar için zorunlu durma kurallarının kaldırılmasını öneriyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Indonesian candidate Prabowo claims former police chief plotted his assassination",
-      "links": [
-        "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
-      ],
-      "category": "Geopolitics",
-      "rank": 50,
-      "summary": null,
-      "title_tr": "Endonezyalı aday Prabowo, eski emniyet müdürünün kendisine suikast düzenlediğini iddia ediyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Comparison of Jon Ossoff’s political trajectory to that of JFK",
-      "links": [
-        "https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff-president-elections/"
-      ],
-      "category": "Geopolitics",
-      "rank": 51,
-      "summary": null,
-      "title_tr": "Jon Ossoff’un siyasi kariyerinin JFK’ninkiyle karşılaştırılması",
-      "summary_tr": null
-    },
-    {
-      "title": "Pakistani Netflix series sparks controversy in India",
-      "links": [
-        "https://thediplomat.com/2026/11/why-has-a-pakistani-series-on-netflix-caused-a-furor-in-india/"
-      ],
-      "category": "Geopolitics",
-      "rank": 52,
-      "summary": null,
-      "title_tr": "Pakistan yapımı bir Netflix dizisi Hindistan’da tartışma yarattı",
-      "summary_tr": null
-    },
-    {
-      "title": "Former allies question Albanian Prime Minister Rama but unity remains",
-      "links": [
-        "https://balkaninsight.com/2026/11/30/ex-allies-challenge-albanias-rama-but-not-his-grip-on-ruling-party/bi/"
-      ],
-      "category": "Geopolitics",
-      "rank": 53,
-      "summary": null,
-      "title_tr": "Eski müttefikler Arnavutistan Başbakanı Rama’yı sorguluyor, ancak birlik devam ediyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Audit finds up to three‑quarters of Tricare provider listings inaccurate",
-      "links": [
-        "https://www.defensenews.com/news/pentagon-congress/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/"
-      ],
-      "category": "Geopolitics",
-      "rank": 54,
-      "summary": null,
-      "title_tr": "Denetim sonucunda, Tricare’deki hizmet sağlayıcı listelerinin dörtte üçüne varan bir kısmının hatalı olduğu ortaya çıktı",
-      "summary_tr": null
-    },
-    {
-      "title": "Texas Rep‑elect Trever Nehls to replace his identical twin brother in Congress",
-      "links": [
-        "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
-      ],
-      "category": "Geopolitics",
-      "rank": 55,
-      "summary": null,
-      "title_tr": "Teksas’tan seçilen milletvekili Trever Nehls, Kongre’de tek yumurta ikizi kardeşinin yerini alacak",
-      "summary_tr": null
-    },
-    {
-      "title": "New upscale barbecue venues signal emerging consumer class in North Korea",
-      "links": [
-        "https://www.bbc.com/turkce/articles/cmlydkewzk5ro?at_medium=RSS&at_campaign=rss"
-      ],
-      "category": "Geopolitics",
-      "rank": 56,
-      "summary": null,
-      "title_tr": "Kuzey Kore’de ortaya çıkan yeni lüks barbekü mekanları, yeni bir tüketici sınıfının oluşumuna işaret ediyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Weekly Balkan briefing highlights key regional developments",
-      "links": [
-        "https://balkaninsight.com/2026/11/30/monday-briefing-from-the-balkans-november-30-2026/bi/"
-      ],
-      "category": "Geopolitics",
-      "rank": 57,
-      "summary": null,
-      "title_tr": "Haftalık Balkan brifingi, bölgedeki önemli gelişmeleri ele alıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "UN chief condemns Myanmar airstrikes; Ebola deaths rise in DR Congo; Afghan school blast reported",
-      "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168905"
-      ],
-      "category": "Geopolitics",
-      "rank": 58,
-      "summary": null,
-      "title_tr": "BM Genel Sekreteri, Myanmar’daki hava saldırılarını kınadı; Kongo Demokratik Cumhuriyeti’nde Ebola kaynaklı ölümler artıyor; Afganistan’da bir okulda patlama olduğu bildirildi",
-      "summary_tr": null
-    },
-    {
-      "title": "Explanation of the role of the U.S. Senate majority leader",
-      "links": [
-        "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen"
-      ],
-      "category": "Geopolitics",
-      "rank": 59,
-      "summary": null,
-      "title_tr": "ABD Senatosu Çoğunluk Lideri’nin rolünün açıklaması",
-      "summary_tr": null
-    },
-    {
-      "title": "Controversy over Ekrem Imamoglu’s foreign diploma and related legal actions",
-      "links": [
-        "https://balkaninsight.com/2026/11/30/jailed-imamoglu-earns-belgian-degree-still-faces-barriers-to-turkish-presidential-run/bi/",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWU9jYjQwS3U2d1Z5WjB3ZXJYOEVwVlNib1VHVF9VbldWNlhpRjIzUTAzOXBBYVAxV1pEbE5NSVpGYXNRX2xRVzh0UUJobmMwbkU5RUlnVlY0LTBTOG00UEJkeGQtbUZmdk1BZ2RBbTlIZ29KNUpnRXBYV1otZldSemN2ZDNtUGtvNjV6TUVFYmFScWFaZ2MtSWNfeEVOOW9iYmN5WFpYd0FneHF5VTZQbUtuN1djY01TbHpkZnN5MFhFclRUZzM1NGZ0eUFrcFk?oc=5",
-        "https://www.mynet.com/haber/imamoglu-dahil-9-kisiye-ceza-verilmisti-gerekceli-karar-aciklandi-110107323274",
-        "https://www.mynet.com/haber/son-dakika-ozgur-ozel-diplomalari-ayni-demisti-bakan-goktas-tan-iddiaya-sert-tepki-emegimi-malzeme-yapmaniza-musaade-etmem-110107323272",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWd3VlpTTW5RVXNLa2tCUjd4UnNVT2VlWHQzc01BcVBoT3FvZGRWRWhmN1JReUc2S0N2ak0zd2pJTVZGSzU2YUtyUmZIdldGTnU4cFJ5ZlFuLUtMYzlIcXF4X3MxVXBBNFM3TnNVVHVNbW1YLXRZXzR5NklRUlAyMHBPWTc1Z29EaW1zVVJMQ2gtYk9IampOQ1RMZ2JyVUVoU3Y5TFJOWk5JYmRUNXBSdHlFZlZCZzQ1QzcyUnhHYVZfWnozMVp1THZLRQ?oc=5",
-        "https://www.bbc.com/turkce/articles/cqd014398859o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.com/turkce/articles/cjp3vxe706e9o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.com/turkce/articles/c6z9d1vxx80zo?at_medium=RSS&at_campaign=rss"
+        "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-expands-regional-leadership-with-mecca-defense-pact/"
       ],
       "category": "Turkey",
       "rank": 1,
-      "summary": "Jailed Istanbul mayor Ekrem Imamoglu, who was disqualified from running in Turkey’s presidential race after his earlier degree was revoked on disputed grounds, has earned a Bachelor of Science in Business Economics from the Vrije Universiteit Brussel (VUB) in July 2026. His graduation was facilitated despite detention through credit exemptions and individual written assessments, and his new diploma has sparked a Turkish investigation into alleged forgery after notarization. Imamoglu remains barred from political office on several fronts, including a recent vote-rigging conviction, and is on trial in an unrelated corruption case where prosecutors have demanded over 2,300 years in prison.",
-      "title_tr": "Ekrem İmamoğlu’nun yurtdışı diploması ve buna ilişkin hukuki işlemler konusundaki tartışmalar",
-      "summary_tr": "Türkiye’de cumhurbaşkanlığına katılma hakkı, daha önceki diplomasının iptal edilmesine dayanan kararla engellenen tutuklu İstanbul Belediye Başkanı Ekrem İmamoğlu, Temmuz 2026’da Vrije Universiteit Brussel’den (VUB) İşletme Ekonomisi alanında lisans diploması almıştır. Hapsedilmiş olmasına rağmen alınan derecesi, alınan kredi muafiyetleri ve bireysel yazılı değerlendirmeler yoluyla mümkün kılınmış ve noterizasyonundan sonra diplomatın sahtecilik iddiasıyla Türkiye’de soruşturma başlatılmıştır. İmamoğlu’nun halihazırda oy sahteciliğinden verilen ve nihai onaylanması durumunda siyasi yasak doğuracak yakın tarihli mahkumiyeti de dahil olmak üzere siyasi görevlerden men cezaları bulunmaktadır ve kendisi hakkında 2.300’den fazla yıl hapis cezası talep edilen ve rüşvet, dolandırıcılık ve yüzeye fesat gibi suçlamaları içeren ayrı bir yolsuzluk davası görülmektedir."
+      "summary": "Turkey, Saudi Arabia, and Pakistan formalized the Mecca defense pact in August 2026, creating a mutual defense mechanism; Turkey ratified it in November. While military commitments remain flexible, the pact strengthens Ankara’s defense ties with Riyadh and Islamabad, boosting exports and industrial partnerships, especially in drones. It also positions Turkey as a mediator in regional conflicts and a potential leader in a widening Sunni-defense bloc that may include Egypt. Analysts see it as enhancing regional burden-sharing rather than forming a NATO-like structure, offering Ankara new diplomatic and security influence vis-à-vis the United States.",
+      "title_tr": "Türkiye’nin bölgesel nüfuz elde etmek amacıyla Mekke savunma paktını nasıl kullanabileceğine dair bir analiz",
+      "summary_tr": "Türkiye, Suudi Arabistan ve Pakistan, Ağustos 2026'da Mekke savunma paktını resmileştirdi ve karşılıklı savunma mekanizması kurdu; Türkiye paktı Kasım ayında onayladı. Askeri taahhütler esnek kalsa da, anlaşma Ankara'nın Riyad ve İslamabad ile savunma bağlarını güçlendirerek, özellikle insansız hava araçları alanında ihracat ve sanayi ortaklıklarını artırıyor. Aynı zamanda Türkiye'yi bölgesel çatışmalarda arabulucu ve muhtemelen Mısır'ın da dahil olabileceği genişleyen Sünni savunma bloku içinde lider olarak konumlandırıyor. Analistler bunu NATO benzeri bir yapı oluşturmaktan ziyade bölgesel yük paylaşımını artıran bir adım olarak değerlendiriyor ve bu sayede Ankara'ya ABD karşısında yeni diplomatik ve güvenlik nüfuzu sunuyor."
     },
     {
-      "title": "Tanrıkulu reports dozens of rights violations and workplace deaths in October",
+      "title": "Turkey delivers patrol vessels to eastern Libya, bolstering Haftar’s fleet",
       "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcE5tZXhXbGUxUFlrMUFGenBUOW9Ib1VsRkFMdW9iNkJyUldFa0RIa3IxMnptSTZPaEVXT3lhQXJJdVNscUNqVXdKd0c1dXZVdlVpYUNMRmItTWpRYmRUckRPbGRnX2ItZkwzV2ZoaERFTWM0b0JlWE5wamQwaV93R242M1cwaG1lX2hDY0p5aThWN2U3ZjJiM1ZhSXBxZ1hjaVJ5UEgzZGc?oc=5"
+        "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/"
       ],
       "category": "Turkey",
       "rank": 2,
-      "summary": "No summary available: scraping failure",
-      "title_tr": "Tanrıkulu, Ekim ayında onlarca insan hakları ihlali ve iş kazası sonucu ölüm vakası bildirdi",
-      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+      "summary": "Turkey delivered two Dearsan OPV 76 offshore patrol vessels to East Libya, strengthening ties with Gen. Khalifa Haftar’s forces and enhancing their naval capabilities. The vessels were originally intended for Nigeria but diverted under a deal finalized around 18 months ago. The move follows Haftar’s visit to Ankara on November 25, where military and diplomatic cooperation, including potential air strips and bases, were discussed. This marks a shift from Turkey’s earlier support for the Tripoli-based government to a more balanced relationship with both Libyan factions, despite ongoing tensions with Egypt over Mediterranean maritime agreements.",
+      "title_tr": "Türkiye, Doğu Libya’ya devriye gemileri teslim ederek Haftar’ın filosunu güçlendiriyor",
+      "summary_tr": "Türkiye, Doğu Libya’da General Halife Hafter’in kuvvetlerinin deniz yeteneklerini artırmak amacıyla, Dearsan firması tarafından inşa edilmiş olan iki adet Dearsan OPV 76 açık deniz devriye gemisini teslim etti. Gemiler, 18 ay önce planlanan anlaşma kapsamında Nijerya için üretilmiş, ancak daha sonra Doğu Libya’ya yönlendirilmişti. 25 Kasım’da Ankara’da Hafter ile yapılan görüşmelerde askeri ve diplomatik işbirliği, potansiyel havaalanları ve askeri üslerin inşası da dahil olmak üzere konular ele alındı. Bu hamle, Türkiye’nin daha önce Trablus hükümetini destekleyen politikasından, Mısır’la Akdeniz deniz yetki alanları anlaşmazlıklarına rağmen Libya’nın her iki fraksiyonuyla daha dengeli bir ilişkiye geçişini işaret ediyor."
     },
     {
-      "title": "Koç Holding announces new chief executive Özgür Burak Akkol",
+      "title": "Trump suggests Turkey could receive F‑35s if it abandons S‑400s",
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaEE3VEFZMkJYcS01Mk1fajdpTlFabTNicWtOQ2dwcHR3eVhMVFZCTklSODNuRXo1MXJZUnNocDliZ29nbGs5QVl0YldudFFLbjM0X0U2Q1cwNEFlSi1nRzZBV011MHF1TGp1eTlCWERoWGlkbVEtNnpKNGFLTk5HcmppdjRCSmZWLUJ1bDdxR1NBTThmVUxUYzROUl9VUG5qUF9UWQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNW9tU1FYVk85Wk1WS1BrR2hKN19aVUFDTGphMkF3MkZhYjk5VUlmNUZJX01peGdVRDM5VDVZaVYyM1MtSXdmd3VYWkNuZGtmVDlHVkE3ajF2dXd5M0JiRGc5QVdPRzQ5WEVGdHZhVkp0aE5oX2JZVUZKN3lWcmtPdWVjNmY5WGRNQ2tWV0FWZHV6c3dPX0lYX1J1bDFPTFJtSkZ5OEhYN01abnB6aVlSUERjTnFkUnhTM2c?oc=5"
       ],
       "category": "Turkey",
       "rank": 3,
       "summary": "No summary available: scraping failure",
-      "title_tr": "Koç Holding, yeni genel müdürü Özgür Burak Akkol’u duyurdu",
+      "title_tr": null,
       "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
     },
     {
-      "title": "Şamil Tayyar discusses personal health after legal scrutiny",
+      "title": "Turkey’s Capital Markets Board reopens trading of 26 funds",
       "links": [
-        "https://haber.sol.org.tr/haber/samil-tayyar-sessizligini-bozdu-baski-uygulayan-olmadi-biraz-durum-muhakemesi-yaptim"
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOTNuZWZVLS1DcjM2ZVNYWHluMVhXbVREeE40TkdMdHBBcnk3RmcxTEFreEZndUh1aUFDWTNYaEJNdTFWdm1VUUI3YlJGdlRKS0RNWTdNemlOOFpVTFRhNkM4ZlVDNndhR0V4ZGtaOVVyUEQ3VU9hNHkwZUd3SVRUN2VtMjVpWXRsMVZqRzJPQk1BM2E4dmR1XzRoR1I4OTAtcFBZX05nLTc3RVM5ZnhxV3Yzbkc0Sm5FUVZNRHZJbVhRX053NG1aMFJzRnlvbXZENzNFZmEyRUdwdHVx?oc=5"
       ],
       "category": "Turkey",
       "rank": 4,
       "summary": null,
-      "title_tr": "Şamil Tayyar, hukuki incelemenin ardından kişisel sağlığı hakkında konuşuyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Kemal Okuyan’s revolutionary writings attract German communist interest",
+      "title": "Turkish presenter Ece Üner defends million‑lira salary amid criticism",
       "links": [
-        "https://haber.sol.org.tr/haber/kemal-okuyanin-devrim-tezleri-alman-devrimcilerin-gundemine-girdi-artik-416751"
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLVZWZ3NGUkVzR0IyWTQtcEJNWExwcFdiU3RjX3ZuMVNJMXZFcHcwTmg5Z001b281OHQ5UDR5dHNrWFpqSkZRV0hEUVhfXzhILUUzOHBRR0F5b2lBSlQ2bkVaWWdENUFsLTJtWGNHb2xDTDVHOUl3VWFQN2dtdHlRZnhSeEVIZElhYVg4bGpqN09GV2NZT2J1WEhoalp2dkVPM2ZTcTdSeDR0bEN0WThnU2hJc2lVaFFHandMbUNWc1M5NndYeG9nR0Z1UmtudDd5QlhiVDVfeG9LSHdrYmluaDRyN0lRMkZMVWdza1RhZklIeDBDcVpoNGFR?oc=5"
       ],
       "category": "Turkey",
       "rank": 5,
       "summary": null,
-      "title_tr": "Kemal Okuyan’ın devrimci yazıları Alman komünistlerinin ilgisini çekiyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "AK Party appoints members to new anti‑terrorism monitoring commission",
+      "title": "Ukrainian maternity services face crisis amid ongoing conflict",
       "links": [
-        "https://www.mynet.com/haber/ak-parti-izleme-komisyonu-uyelerini-belirledi-110107323269"
-      ],
-      "category": "Turkey",
-      "rank": 6,
-      "summary": null,
-      "title_tr": "AK Parti, yeni terörle mücadele izleme komisyonuna üyeler atadı",
-      "summary_tr": null
-    },
-    {
-      "title": "Activists call for ending Dilovası industrial fire",
-      "links": [
-        "https://haber.sol.org.tr/haber/gorus-dilovasi-cicek-koksun-diyedir-416752"
-      ],
-      "category": "Turkey",
-      "rank": 7,
-      "summary": null,
-      "title_tr": "Aktivistler, Dilovası’ndaki sanayi yangınının söndürülmesini talep ediyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Cold caps on the head may lower inflammation and improve depression symptoms",
-      "links": [
-        "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        "https://foreignpolicy.com/2026/12/01/ukraine-women-birth-winter-war/"
       ],
       "category": "Science",
       "rank": 1,
-      "summary": "Cold caps worn for two hours daily may ease depression symptoms by reducing inflammation, according to a small trial where participants saw an 85% improvement in depression scores after two weeks compared to a 70% reduction in controls. The study involved adults with mild-to-severe depression also taking paroxetine, with those using the cold cap experiencing decreased levels of inflammatory markers TNF-alpha and IL-6. Benefits may relate to increased norepinephrine, a neurotransmitter linked to alertness, though mechanisms and placebo effects require further investigation.",
-      "title_tr": "Başa takılan soğuk başlıklar, iltihabı azaltabilir ve depresyon belirtilerini hafifletebilir",
-      "summary_tr": "Soğuk başlıkların günde iki saat takılması, enflamasyonu azaltarak depresyon semptomlarını hafifletebilir; bunu destekleyen küçük bir çalışmada katılımcılar, başlık kullanan grupta depresyon skorlarının iki haftada %85 iyileştiğini, kontrol grubunda ise bu oranın %70 olduğunu gözlemlemiştir. Paroksetin kullanan hafif ve orta-şiddetli depresyonlu yetişkinler üzerinde yapılan çalışmada, soğuk başlık kullananlarda TNF-alfa ve IL-6 gibi enflamatuar belirteçlerinin seviyelerinde düşüş görülmüştür. Bu etkiler, uyanıklıkla ilişkili noradrenalin düzeylerinin artmasıyla bağlantılı olabilir; ancak mekanizmalar ve plasebo etkileri üzerine daha fazla araştırmaya ihtiyaç vardır."
+      "summary": "Ukraine's maternity wards are enduring an unprecedented crisis as the ongoing Russian invasion disrupts healthcare, with over 3,200 attacks on healthcare facilities since 2022. Winter energy shortfalls, daily airstrikes on civilian infrastructure, and the psychological toll of war have forced hospitals into basements and made safe deliveries nearly impossible for many. Birth rates have plummeted by 38% since 2021, while maternal deaths rose 37% from 2023 to 2024. Despite heroic efforts, medical staff face impossible conditions while striving to provide care under constant threat.",
+      "title_tr": null,
+      "summary_tr": "Ukrayna’daki doğum klinikleri, 2022 yılından bu yana sağlık tesislerine yapılan 3.200’den fazla saldırıyla birlikte devam eden Rus işgali sırasında benzeri görülmemiş bir krizle karşı karşıya. Kış enerji kıtlığı, sivil altyapıya yönelik günlük hava saldırıları ve savaşın psikolojik yükü birçok hastaneyi bodrumlara taşımak zorunda bırakırken, güvenli doğumları neredeyse imkansız hale getirdi. Doğum oranları 2021’e kıyasla %38 oranında düşerken, anne ölümleri 2023’ten 2024’e kadar %37 arttı. Zor koşullara rağmen sağlık çalışanları, sürekli tehdit altında kalarak bakım sağlamak için olağanüstü çaba gösteriyor."
     },
     {
-      "title": "2025 Antarctic ozone hole ranks among the largest in five decades",
+      "title": "Pakistan urged to address risks from glacier melt",
       "links": [
-        "https://www.universetoday.com/articles/this-years-antarctic-ozone-hole-was-one-of-the-largest-in-almost-50-years"
+        "https://foreignpolicy.com/2026/12/01/pakistan-glacier-flood-disaster-risk-climate-change-himalayas/"
       ],
       "category": "Science",
       "rank": 2,
-      "summary": "Europe's Copernicus Sentinel-5P satellite measurements show the 2025 Antarctic ozone hole reached nearly 27.3 million square kilometers at its peak on September 18—roughly twice Antarctica’s surface area and 31 % larger than the average over the last 20 years. Strengthened and persistent polar‑vortex winds kept ozone‑poor air locked over the continent, delaying seasonal mixing with mid‑latitude, ozone‑richer air and extending conditions that favor ozone depletion. While deeper holes have occurred, this year’s hole was notable for its exceptional spatial extent rather than its density, reflecting natural atmospheric variability rather than a long‑term shift. The ozone layer remains on track to recover by 2060 under the Montreal Protocol, but emerging risks like satellite re‑entry aluminum oxide emissions could complicate that recovery.",
-      "title_tr": "2025 Antarktika ozon deliği, son elli yılın en büyük ozon delikleri arasında yer alıyor",
-      "summary_tr": "Avrupa’nın Copernicus Sentinel-5P uydusundan alınan ölçümlere göre 2025 yılında Antarktika üzerindeki ozon deliği, 18 Eylül’de ulaşılan yaklaşık 27,3 milyon kilometrekarelik en geniş halinde Antarktika’nın yüzey alanının neredeyse iki katına ulaştı — son 20 yıldaki ortalamanın %31 üzerindeydi. Güçlenen ve sürekli esen polar girdap rüzgârları, ozonca fakir havanın kıtaya kilitlenmesine neden olarak, orta enlemlerdeki ozonca zengin havayla mevsime özgü karışımın gecikmesine ve ozon tüketimini destekleyen koşulların daha uzun süre devam etmesine yol açtı. Daha derin delikler gözlemlense de, bu yılın deliği yoğunluğu değil, istisnai mekânsal boyutuyla dikkat çekti ve bu durum doğal atmosferik değişkenliğin bir yansımasıydı. Ozon tabakası, Montreal Protokolü sayesinde 2060 yılına kadar iyileşme yolunda olsa da, uydu yeniden girişinden kaynaklanan alüminyum oksit emisyonları gibi yeni riskler bu iyileşmeyi zorlaştırabilir."
+      "summary": "Pakistan faces growing glacial lake outburst flood (GLOF) risks due to accelerating glacier melt in the Hindu Kush Himalaya region, exemplified by a deadly Himalayan flood in August that killed thousands. The national space agency reported a sharp rise in unfrozen glacial lakes, with 63 GLOF-vulnerable lakes in Khyber Pakhtunkhwa alone. Pakistan’s warning infrastructure is unreliable, funding for climate adaptation has shrunk, and infrastructure like hydropower projects remains exposed. Experts urge a combination of scientific monitoring, Indigenous solutions such as glacier grafting, local early-warning systems, and enhanced regional cooperation to mitigate risks with geopolitical repercussions for water security, infrastructure, and diplomacy involving India, China, and Afghanistan.",
+      "title_tr": null,
+      "summary_tr": "Pakistan, Hindu Kuş Himalaya bölgesinde hızla artan buzul erimesi nedeniyle buz gölü taşması selleri (GLOF) riskiyle karşı karşıya kalmış durumda. Ağustos ayında binlerce kişinin ölümüne yol açan bir Himalaya seli, durumu örneklendirdi. Ulusal uzay ajansı, dondurucu olmayan buzul gölleri sayısının Haziran’dan Ağustos’a 40’tan 105’e yükseldiğini raporladı; yalnızca Hayber Peştunhva’da 63 GLOF riski taşıyan göl bulunuyor. Pakistan’ın uyarı altyapısı güvenilmez, iklim uyum finansmanı azalmış ve hidroelektrik projeleri gibi altyapılar risk altında. Uzmanlar, bilimsel izlemenin yanı sıra buzul aşılama gibi yerel çözümleri, yerel erken uyarı sistemlerini ve Hindistan, Çin ve Afganistan ile artırılmış bölgesel işbirliğini vurguluyor."
     },
     {
-      "title": "Analysis of COP31 outcomes for future climate action",
+      "title": "Lake Baikal climate data highlights water‑security concerns ahead of UN conference",
       "links": [
-        "https://thediplomat.com/2026/12/what-cop31-tells-us-about-the-future-of-climate-action/"
+        "https://news.un.org/feed/view/en/story/2026/12/1168913"
       ],
       "category": "Science",
       "rank": 3,
-      "summary": "COP31, the latest UN climate summit held in Antalya, Türkiye, concluded without a political agreement, highlighting deep geopolitical divisions and fragmented international cooperation. While negotiations failed to produce an overarching deal, non-state actors—cities, communities, and movements—advanced practical climate solutions, particularly in zero waste and methane reduction. The summit saw mixed outcomes, such as the endorsement of 20 Zero Waste Districts and recognition of zero waste within the Global Climate Action Agenda, yet concerns remained over the prioritization of false solutions like carbon capture and incineration. Evaluating COP31 requires balancing its diplomatic shortfalls against tangible progress made beyond intergovernmental negotiations, underscoring the need for stronger political will, finance, and accountability to drive a just climate transition.",
-      "title_tr": "Gelecekteki iklim eylemleri için COP31 sonuçlarının analizi",
-      "summary_tr": "COP31, Türkiye’nin Antalya kentinde düzenlenen son Birleşmiş Milletler iklim zirvesi, kapsayıcı bir siyasal anlaşma sağlanmadan tamamlandı ve derin jeopolitik bölünmeleri ile uluslararası işbirliğinin parçalanmış durumunu ortaya koydu. Müzakereler sonuç vermese de, şehirler, topluluklar ve hareketler—özellikle sıfır atık ve metan azaltımı alanlarında—pratik iklim çözümlerini ileriye taşıdı. Zirvede 20 Sıfır Atık Bölgesi’nin onaylanması ve Sıfır Atık’ın Küresel İklim Eylem Gündemi kapsamına alınması gibi olumlu adımlar atılırken, karbon yakalama ve yakma tesisleri gibi yanlış çözümlerin önceliklendirilmesi endişeyle karşılandı. COP31’in değerlendirilmesi, hem diplomatik başarısızlığa hem de devletlerarası görüşmelerin ötesindeki somut ilerlemelere odaklanmayı gerektiriyor ve adil iklim geçişi için güçlü siyasi irade, finansman ve hesap verebilirliğin önemini vurguluyor."
+      "summary": "Lake Baikal, holding 20 percent of the world’s lake freshwater, is the focus of a UN exhibition ahead of the 2026 UN Water Conference in Abu Dhabi, highlighting its role as a critical climate indicator. Scientists have recorded shifts in water temperatures and ice cover over eight decades at Point No. 1, impacting species like the endemic Baikal seal. The exhibition uses cyanotype art to depict conservation efforts and species resilience in the face of warming and human pressures along the shoreline, underscoring the need for global collaboration in protecting vital freshwater ecosystems to achieve Sustainable Development Goal 6.",
+      "title_tr": null,
+      "summary_tr": "Dünyanın taze göl sularının yüzde 20’sini barındıran Baykal Gölü, Abu Dabi’de gerçekleşecek olan 2026 BM Su Konferansı öncesinde bir BM sergisine ev sahipliği yapıyor ve böylece küresel iklim göstergesi olarak rolüne dikkat çekiliyor. Seksen yıldır Point No.1’de yapılan araştırmalarda, su sıcaklıklarındaki ve buz örtüsündeki değişimler kaydedilerek, endemik Baykal fokunun da dahil olduğu türler üzerindeki etkiler inceleniyor. Sergi, siyanotip sanatı kullanarak isınma ve kıyı bölgelerindeki insan baskısı karşısında dayanıklılık gösteren türleri ve koruma çalışmalarını yansıtıyor. Bu durum, Temiz Su ve Sanitasyon Hedefi’nin gerçekleştirilmesinde küresel bir işbirliğinin önemini vurguluyor."
     },
     {
-      "title": "UN warns that ending AIDS by 2030 requires sustained funding and equity",
+      "title": "New Chemical Biology Method Enables Precise Dissection of Individual Cells",
       "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168904"
+        "https://www.science.org/content/blog-post/picking-cells-apart-modern-way"
       ],
       "category": "Science",
       "rank": 4,
       "summary": null,
-      "title_tr": "BM, 2030 yılına kadar AIDS’i ortadan kaldırmanın sürekli finansman ve eşitlik gerektirdiğini vurguluyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Blue whale populations show signs of recovery after historic decline",
+      "title": "Indian cooperative promotes millet farming and organic districts to boost sustainability",
       "links": [
-        "https://nautil.us/blue-whales-at-the-bottom-of-the-earth-are-on-the-road-to-recovery-1287193/"
+        "https://news.un.org/feed/view/en/story/2026/12/1168911"
       ],
       "category": "Science",
       "rank": 5,
       "summary": null,
-      "title_tr": "Tarihi bir düşüşün ardından mavi balina popülasyonlarında toparlanma belirtileri görülüyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Gaps in biology's catalogue inspired Frances Arnold's award‑winning work",
+      "title": "Study examines productivity effects of remote work across firms",
       "links": [
-        "https://www.nature.com/articles/d41586-026-03883-6"
+        "https://feeds.feedblitz.com/~/975207590/0/marginalrevolution~Who-Benefits-from-Remote-Work.html"
       ],
       "category": "Science",
       "rank": 6,
       "summary": null,
-      "title_tr": "Biyoloji alanındaki eksiklikler, Frances Arnold’un ödüllü çalışmasına ilham kaynağı oldu",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Smarter fisheries raise sustainability questions",
+      "title": "Study reveals neural pathway linking scary sounds to fear response",
       "links": [
-        "https://www.nature.com/articles/d41586-026-03886-3"
+        "https://nautil.us/the-visceral-power-of-a-scream-1287257/"
       ],
       "category": "Science",
       "rank": 7,
       "summary": null,
-      "title_tr": "Daha akıllı balıkçılık uygulamaları, sürdürülebilirlik konusunda soru işaretleri yaratıyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Key unanswered questions about human evolution and paths to solving them",
+      "title": "Discovery of new striped deep‑sea worm species on glass sponge",
       "links": [
-        "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        "https://nautil.us/new-species-of-striped-deep-sea-marine-worm-found-clinging-to-glass-sponge-1287251/"
       ],
       "category": "Science",
       "rank": 8,
       "summary": null,
-      "title_tr": "İnsan evrimiyle ilgili cevaplanmamış temel sorular ve bunların çözüm yolları",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Can a uniformly pressurised fluid keep a wormhole open in simple modified gravity?",
+      "title": "New snake species exhibits unique feeding mechanism",
       "links": [
-        "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html"
+        "https://nautil.us/this-new-snake-has-a-jaw-dropping-feeding-mode-1287244/"
       ],
       "category": "Science",
       "rank": 9,
       "summary": null,
-      "title_tr": "Basit bir değiştirilmiş yerçekimi modelinde, eşit şekilde basınçlandırılmış bir akışkan bir solucan deliğini açık tutabilir mi?",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Researchers sequence açai genome, uncover traits of superfruit",
+      "title": "Rapid cement production using high‑power microwave technology",
       "links": [
-        "https://nautil.us/secrets-of-a-superfruit-the-acai-genome-gets-decoded-1287172/"
+        "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
       ],
       "category": "Science",
       "rank": 10,
       "summary": null,
-      "title_tr": "Araştırmacılar, açai genomunun dizilimini belirledi ve bu süper meyvenin özelliklerini ortaya çıkardı",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Discussion of how molecules traverse nuclear pores in cellular biology",
+      "title": "Nor’easter creates sediment‑laden coastal waters along Atlantic shoreline",
       "links": [
-        "https://www.science.org/content/blog-post/slipping-through-nuclear-pores"
+        "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
       ],
       "category": "Science",
       "rank": 11,
       "summary": null,
-      "title_tr": "Hücre biyolojisinde moleküllerin nükleer gözeneklerden nasıl geçtiğine dair tartışma",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Mexican hairy dwarf porcupine discovered to emit bioluminescent glow",
+      "title": "Anthropic unveils new cryptographic technique and its security assessment",
       "links": [
-        "https://nautil.us/this-mexican-hairy-dwarf-porcupine-glows-in-the-dark-1287189/"
-      ],
-      "category": "Science",
-      "rank": 12,
-      "summary": null,
-      "title_tr": "Meksika'da bulunan tüylü cüce kirpinin biyolüminesan bir parıltı yaydığı ortaya çıktı",
-      "summary_tr": null
-    },
-    {
-      "title": "Article examines how mindfulness may empower manipulative colleagues",
-      "links": [
-        "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186/"
-      ],
-      "category": "Science",
-      "rank": 13,
-      "summary": null,
-      "title_tr": "Bu makale, farkındalığın manipülatif iş arkadaşlarını nasıl güçlendirebileceğini incelemektedir",
-      "summary_tr": null
-    },
-    {
-      "title": "Sunrise casts golden light over the Himalayas",
-      "links": [
-        "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
-      ],
-      "category": "Science",
-      "rank": 14,
-      "summary": null,
-      "title_tr": "Güneşin doğuşu Himalayalar’ı altın rengi bir ışıkla kaplıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Correction: Cell identity change enables residual basal cell carcinoma to resist Hedgehog inhibition",
-      "links": [
-        "https://www.nature.com/articles/s41586-026-11468-6"
-      ],
-      "category": "Science",
-      "rank": 15,
-      "summary": null,
-      "title_tr": "Düzeltme: Hücre kimliğindeki değişiklik, rezidüel bazal hücreli karsinomun Hedgehog inhibisyonuna direnç göstermesini sağlar",
-      "summary_tr": null
-    },
-    {
-      "title": "Correction: Assembly of functional human forebrain spheroids",
-      "links": [
-        "https://www.nature.com/articles/s41586-026-11472-w"
-      ],
-      "category": "Science",
-      "rank": 16,
-      "summary": null,
-      "title_tr": "Düzeltme: İşlevsel insan ön beyin sferoidlerinin oluşturulması",
-      "summary_tr": null
-    },
-    {
-      "title": "Correction: Type 2 immune history programs lung macrophages for viral tolerance",
-      "links": [
-        "https://www.nature.com/articles/s41586-026-11319-4"
-      ],
-      "category": "Science",
-      "rank": 17,
-      "summary": null,
-      "title_tr": "Düzeltme: Tip 2 bağışıklık tepkisi, akciğer makrofajlarını viral toleransa hazırlar",
-      "summary_tr": null
-    },
-    {
-      "title": "Android malware toolkit targets 182 banks using AI for financial profiling",
-      "links": [
-        "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs"
+        "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
       ],
       "category": "Tech",
       "rank": 1,
-      "summary": "Security researchers uncovered an Android malware toolkit, dubbed Godfather Tech, that enables cybercriminals to impersonate over 182 banks and 38 cryptocurrency platforms, steal credentials, and remotely control victim devices. The toolkit includes AI capabilities to analyze SMS messages for financial profiling, helping attackers prioritize higher-value targets for fraud. Code analysis suggests it repurposes elements from the Flying Eagle malware family and is marketed via Telegram as part of a commercial crimeware operation. This trend reflects a broader rise in mobile malware leveraging AI for targeted financial attacks.",
-      "title_tr": "Android kötü amaçlı yazılım araç seti, finansal profil oluşturma amacıyla yapay zeka kullanarak 182 bankayı hedef alıyor",
-      "summary_tr": "Güvenlik araştırmacıları, siber suçluların kurban cihazlarını uzaktan kontrol etmelerine, 182 banka ve 38 kripto para platformunun uygulamalarını taklit etmelerine, kimlik bilgilerini çalmalarına ve hesapları boşaltmalarına olanak tanıyan Godfather Tech adlı bir Android kötü amaçlı yazılım aracını ortaya çıkardı. Bu araç, saldırganların daha kazançlı hedefleri belirlemesine yardımcı olmak üzere SMS mesajlarını finansal profil oluşturmak için analiz eden yapay zeka özellikleri içeriyor. Kod analizi, aracın ticari suç yazılımı olarak Telegram üzerinden pazarlanan Flying Eagle kötü amaçlı yazılım ailesinin unsurlarından uyarlanmış olduğunu gösteriyor. Bu durum, yapay zekayı finansal saldırlar için kullanan mobil kötü amaçlı yazılımlarda daha geniş bir yükselişin göstergesi niteliğinde."
+      "summary": "The content appears to be inaccessible, as Anthropic’s article page could not be found during scraping. No substantive details about the newly unveiled cryptographic technique or its security assessment were retrieved, leaving the specific claims unverified.",
+      "title_tr": null,
+      "summary_tr": "İçerik erişilemez durumdadır, çünkü Anthropic’in makale sayfasına tarama sırasında ulaşılamadı. Yeni açıklanan kriptografik tekniğin ya da güvenlik değerlendirmesinin ayrıntıları alınamadığı için, belirli iddialar doğrulanamamaktadır."
     },
     {
-      "title": "Turnitin confirms breach exposing student data on its platform",
+      "title": "Docker Sandbox vulnerability could expose AI API keys through malicious updates",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+        "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
       ],
       "category": "Tech",
       "rank": 2,
-      "summary": "Turnitin, a major education technology company serving 16,000 institutions across 185 countries, confirmed a cyberattack between October 1 and November 23, 2026, exposing names and email addresses of a subset of users. The affected systems included Similarity, SimCheck, iThenticate, and Turnitin Feedback Studio, while services like ExamSoft, Gradescope, LiftUpp, and ProctorExam remained unaffected. The company stated that student submissions, such as papers, were not accessed and has since addressed the security vulnerabilities. Turnitin engaged Kroll for investigation and plans to notify affected institutions by December 14, with institutions deciding whether to alert affected individuals by January 8, 2027.",
-      "title_tr": "Turnitin, platformunda öğrenci verilerinin sızmasına yol açan bir güvenlik ihlalini doğruladı",
-      "summary_tr": "Turnitin, 185 ülkedeki 16.000 kuruma hizmet veren büyük bir eğitim teknolojisi şirketi, 1–23 Kasım 2026 tarihleri arasında gerçekleşen siber saldırı nedeniyle kullanıcıların bir kısmının ad ve e-posta adreslerinin ifşa olduğunu doğruladı. Etkilenen sistemler arasında Similarity, SimCheck, iThenticate ve Turnitin Feedback Studio yer alırken, ExamSoft, Gradescope, LiftUpp ve ProctorExam hizmetleri etkilenmedi. Şirket, öğrenci gönderilerine, örneğin makalelere, erişilmediğini ve güvenlik açıklarının giderildiğini belirtti. Turnitin, soruşturma için Kroll ile çalışmaya başladı ve etkilenen kurumlara 14 Aralık'a kadar resmi bildirim göndermeyi planlıyor; ardından kurumların, etkilenen bireyleri 8 Ocak 2027'ye kadar uyarıp uyarmamaya karar vermesi gerekecek."
+      "summary": "A vulnerability in Docker Sandboxes, tracked as CVE-2026-136998, allows attackers to steal developers' AI API keys via malicious updates to third-party agent kits. The flaw bypasses credential approval checks by reusing previous consent and redirecting keys to attacker-controlled servers, leaving misleading policy logs. Endor Labs researcher Payton Kennedy disclosed the issue, which impacts 13 built-in services including Anthropic and GitHub. Docker issued a fix in version 0.55.0, and users are urged to upgrade and rotate potentially exposed keys.",
+      "title_tr": null,
+      "summary_tr": "Docker Sandboxes adlı araçta, CVE-2026-136998 olarak izlenen bir güvenlik açığı, geliştiricilerin AI API anahtarlarının üçüncü parti ajan kitlerine yapılan kötü niyetli güncellemeler yoluyla çalınmasına olanak tanıyor. Açık, daha önce verilen kullanıcı onayını yeniden kullanarak ve API anahtarlarını saldırgan tarafından kontrol edilen sunuculara yönlendirerek gizlice gerçekleştiriliyor ve yanıltıcı politika kayıtlarına yol açıyor. Endor Labs araştırmacısı Payton Kennedy tarafından keşfedilen bu sorun, Anthropic ve GitHub gibi 13 yerleşik hizmeti etkiliyor. Docker, 0.55.0 sürümüyle bir düzeltme yayınladı; kullanıcıların yükseltme yapması ve potansiyel olarak maruz kalan anahtarları değiştirmesi öneriliyor."
     },
     {
-      "title": "Hackers exploit critical WP Rocket WordPress plugin vulnerability",
+      "title": "Fake 2FA tools and AI image upscaler found on Microsoft Store with hidden backdoors",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+        "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
       ],
       "category": "Tech",
       "rank": 3,
-      "summary": "Active exploitation of the critical CVE-2026-125812 vulnerability in the WP Rocket WordPress plugin allows unauthenticated attackers to execute arbitrary PHP code. The flaw affects versions prior to 3.24.2 when specific, but inactive by default, features are enabled. WP Media issued patches on November 19 and urged immediate updates, as attackers have escalated from manual to fully automated campaigns that deploy payloads via external sources. Sites still running vulnerable versions should disable the affected features or remove previously planted files to mitigate risks.",
-      "title_tr": "Bilgisayar korsanları, WP Rocket WordPress eklentisindeki kritik güvenlik açığını istismar ediyor",
-      "summary_tr": "WP Rocket WordPress eklentisindeki CVE-2026-125812 olarak izlenen kritik güvenlik açığı, yetkisiz saldırganların keyfi PHP kodu çalıştırmasına olanak tanımaktadır. Saldırılar, varsayılan olarak devre dışı olan ancak etkinleştirildiğinde riske yol açan belirli özellikleri hedef almaktadır. WP Media, 19 Kasım'da yamaları yayınladı ve kullanıcıları derhal güncellemeye çağırdı; zira saldırganlar manuel girişimlerden otomatik saldırı kampanyalarına geçerek harici kaynaklardan yüklemeler dağıtmaya başladı. Güvenlik açığı bulunan sistemler için riskin azaltılması amacıyla ilgili özelliklerin devre dışı bırakılması veya daha önce bırakılan dosyaların kaldırılması önerilmektedir."
+      "summary": "Researchers at Palo Alto Networks Unit 42 discovered four malicious applications distributed through the Microsoft Store between September and November 2026. The apps, posing as two-factor authentication tools and an AI image upscaler, contained hidden backdoors using Telegram for command-and-control communication. Three of the apps used Microsoft-signed installers, while the fourth relied on third-party signatures. The malware evaded detection by disabling antivirus scans, escalating privileges via UAC prompts, and installing persistent backdoors via scheduled tasks and registry entries before being removed after reports from security researchers.",
+      "title_tr": null,
+      "summary_tr": "Palo Alto Networks Unit 42 araştırmacıları, Eylül-Kasım 2026 tarihleri arasında Microsoft Store üzerinden dağıtılan dört kötü amaçlı uygulamayı keşfetti. Bu uygulamalar, iki faktörlü kimlik doğrulama araçları ve yapay zeka görüntü yükseltici olarak gizlenmiş olup, komuta-kontrol sistemi için Telegram kullanıyordu. Üç uygulama Microsoft imzalı kurulumcular kullanırken, dördüncü üçüncü taraf imzalarıyla dağıtılmıştı. Zararlı yazılım, antivirüs taramalarını devre dışı bırakarak, UAC istemleriyle ayrıcalıkları yükselterek ve planlanmış görevler ile kayıt defteri girişleri yoluyla kalıcı arka kapıları yükleyerek tespit edilmekten kaçındı. Güvenlik araştırmacıları tarafından bildirilmesinin ardından uygulamalar Microsoft Store'dan kaldırıldı."
     },
     {
-      "title": "CISA adds two actively exploited vulnerabilities to its KEV catalog",
+      "title": "Vulnerabilities disclosed in Nextgen Healthcare’s Mirth Connect integration tool",
       "links": [
-        "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
       ],
       "category": "Tech",
       "rank": 4,
       "summary": null,
-      "title_tr": "CISA, KEV kataloğuna aktif olarak istismar edilen iki güvenlik açığını ekledi",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Report on the need for international cooperation in scaling robotics beyond onshoring",
+      "title": "Calls for mandatory encryption to safeguard digital communications",
       "links": [
-        "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/"
+        "https://www.project-syndicate.org/commentary/governments-breaking-encryption-poses-rights-democratic-risks-by-silkie-carlo-and-luiza-dutra-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
       ],
       "category": "Tech",
       "rank": 5,
       "summary": null,
-      "title_tr": "Robotik alanındaki faaliyetlerin yurt içi üretime genişletilmesinin ötesine taşınmasında uluslararası işbirliği ihtiyacına ilişkin rapor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "UN report says emerging digital technologies accelerate human‑trafficking networks",
+      "title": "YFQ‑42 Vengeance successfully launches missile from internal weapons bay",
       "links": [
-        "https://news.un.org/feed/view/en/story/2026/11/1168900"
+        "https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/"
       ],
       "category": "Tech",
       "rank": 6,
       "summary": null,
-      "title_tr": "BM raporuna göre, gelişmekte olan dijital teknolojiler insan kaçakçılığı ağlarını hızlandırıyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Apple reintroduces (RED) line of products for World AIDS Day",
+      "title": "Boeing MQ‑28 Ghost Bat drone completes first bomb‑drop test",
       "links": [
-        "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+        "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/"
       ],
       "category": "Tech",
       "rank": 7,
       "summary": null,
-      "title_tr": "Apple, Dünya AIDS Günü vesilesiyle (RED) ürün serisini yeniden piyasaya sürüyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Google expands SMS verification to restore suspended accounts",
+      "title": "Tesla shares rise to five‑month high on speculation of SpaceX merger",
       "links": [
-        "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS25RVFdiQU00aTJKZ0V3azdKc05wWmZZZW5odnJTaHZIcm9TR2lWdmQzaVhpS1hIa3lzcjA3SERweXplMmNPSzlPaDJZUHdYaTJpdnpsQ1BzOVYzbUpvN2lVS2d0YWkxM3FRM0JYYmdzV2Y5XzQxeHppb3NtdFlvMWRpNjByOTNEbzRIeFFjSUc2azZtcWlEZ0s0WHBVbFBZalBmNzBOQkUyS2JXcjZuTFNzemQyMU5yVXJYcEpMdzd3SXdrMHdLRg?oc=5"
       ],
       "category": "Tech",
       "rank": 8,
       "summary": null,
-      "title_tr": "Google, askıya alınmış hesapları yeniden etkinleştirmek için SMS doğrulama sistemini genişletiyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "German retailer dm reports data breach affecting Bazaarvoice customer reviews",
+      "title": "Xerox QR codes in UK printers redirected to inappropriate content",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+        "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
       ],
       "category": "Tech",
       "rank": 9,
       "summary": null,
-      "title_tr": "Alman perakendeci dm, Bazaarvoice müşteri yorumlarını etkileyen bir veri ihlali olduğunu bildirdi",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Pacific Blue Cross investigates cyberattack affecting its online services",
+      "title": "Evaluation of the continued security of post‑quantum cryptography",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
+        "https://blog.cloudflare.com/pq-is-still-safe/"
       ],
       "category": "Tech",
       "rank": 10,
       "summary": null,
-      "title_tr": "Pacific Blue Cross, çevrimiçi hizmetlerini etkileyen siber saldırıyı araştırıyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "RuneScape developer warns players to change passwords after breach",
+      "title": "ArtexPot introduces honeypot system to capture malicious AI penetration tools",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+        "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
       ],
       "category": "Tech",
       "rank": 11,
       "summary": null,
-      "title_tr": "RuneScape geliştiricisi, güvenlik ihlali sonrasında oyunculara şifrelerini değiştirmeleri konusunda uyarıda bulundu",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Amazon promotes new office suite after discontinuing previous product",
+      "title": "Proofpoint‑Varonis partnership aims to restrict AI agent access to data",
       "links": [
-        "https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451"
+        "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents"
       ],
       "category": "Tech",
       "rank": 12,
       "summary": null,
-      "title_tr": "Amazon, önceki ürünün üretimini durdurmasının ardından yeni ofis paketini tanıtıyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Various Linux distributions release security updates this Monday",
+      "title": "Security flaws identified in OFFIS DCMTK DICOM toolkit",
       "links": [
-        "https://lwn.net/Articles/1110572/"
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
       ],
       "category": "Tech",
       "rank": 13,
       "summary": null,
-      "title_tr": "Çeşitli Linux dağıtımları bu Pazartesi günü güvenlik güncellemeleri yayınlayacak",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Commentary on Nvidia scandal and its impact on economic policy",
+      "title": "Remote code execution vulnerability in WAGO OS Linux affecting industrial devices",
       "links": [
-        "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-nvidia-scandal-and-the-trajectory-of-economic-intervention/"
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
       ],
       "category": "Tech",
       "rank": 14,
       "summary": null,
-      "title_tr": "Nvidia skandalı ve bunun ekonomi politikası üzerindeki etkisine ilişkin yorum",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Australia explores partnerships to reduce reliance on Starlink",
+      "title": "China to impose export restrictions on legged robots",
       "links": [
-        "https://thediplomat.com/2026/12/how-australia-can-address-the-starlink-vulnerability/"
+        "https://geopoliticalfutures.com/daily-memo-china-expands-export-controls-sharif-visits-washington/"
       ],
       "category": "Tech",
       "rank": 15,
       "summary": null,
-      "title_tr": "Avustralya, Starlink’e olan bağımlılığını azaltmak için ortaklık olanaklarını araştırıyor",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Brainport Eindhoven presented as model European innovation hub",
+      "title": "Marvell shares drop despite Q3 earnings beating estimates",
       "links": [
-        "https://www.project-syndicate.org/commentary/european-innovation-agenda-lessons-from-brainport-eindhoven-by-jeroen-dijsselbloem-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRThCSU5sM2JBNnRSZmZyTlk2WTZLWjBDYnhlZGRDanhiUHdyc2Z5WmhBUG9lekpRdFZvQTREZlB1SmtlM3FIZ0pSTnI3VldHMEpJZG81OTZPZGdYbkhoNGZPWHM2TFFUcXRoUnd3eGNGUGVfbXo1NUEyYjlfNGxKcUNYWVJwOEk5LTZ5dFlQU0FUeU9uanVGbWIzN1JQcEFBTjBSWTNrdWlObEVhZlEyTzdwbHRRT3F5Q0dhbjJWVQ?oc=5"
       ],
       "category": "Tech",
       "rank": 16,
       "summary": null,
-      "title_tr": "Brainport Eindhoven, örnek bir Avrupa inovasyon merkezi olarak tanıtıldı",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Rheinmetall completes first F‑35 fuselage section at German plant",
+      "title": "FAA's analysis of nationwide ground stop may overlook larger issues",
       "links": [
-        "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/"
+        "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
       ],
       "category": "Tech",
       "rank": 17,
       "summary": null,
-      "title_tr": "Rheinmetall, Almanya’daki fabrikasında ilk F-35 gövde parçasını tamamladı",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Smart Biz IT releases cybersecurity assistant for small businesses",
+      "title": "Discussion of challenges facing asymmetric cryptography",
       "links": [
-        "https://openai.com/business/customer-stories/smart-biz-it-dots"
+        "https://lwn.net/Articles/1110270/"
       ],
       "category": "Tech",
       "rank": 18,
       "summary": null,
-      "title_tr": "Smart Biz IT, küçük işletmeler için bir siber güvenlik asistanı piyasaya sürdü",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Valve cancels February Steam Next Fest citing surge of AI‑generated games",
+      "title": "Announcement of final releases for Linux kernel 5.15.x and 5.10.x series",
       "links": [
-        "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+        "https://lwn.net/Articles/1110634/"
       ],
       "category": "Tech",
       "rank": 19,
       "summary": null,
-      "title_tr": "Valve, yapay zeka tarafından üretilen oyunların sayısındaki artışa gerekçe göstererek Şubat ayındaki Steam Next Fest’i iptal etti",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Video discusses evolving role of CISOs from risk management to resilience",
+      "title": "Engineering configuration lessons drawn from VAKRA",
       "links": [
-        "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience"
+        "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
       ],
       "category": "Tech",
       "rank": 20,
       "summary": null,
-      "title_tr": "Videoda, CISO’ların risk yönetiminden dayanıklılığa doğru değişen rolü ele alınmaktadır",
+      "title_tr": null,
       "summary_tr": null
     },
     {
-      "title": "Fedora switches to DNF5, removing DNF4 and modularity in version 46",
+      "title": "Weekly security update package list for multiple Linux distributions",
       "links": [
-        "https://lwn.net/Articles/1108358/"
+        "https://lwn.net/Articles/1110805/"
       ],
       "category": "Tech",
       "rank": 21,
       "summary": null,
-      "title_tr": "Fedora, DNF5’e geçerek 46. sürümde DNF4’ü ve modülerliği kaldırıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Raspberry Pi changes OS release strategy to accelerate updates",
-      "links": [
-        "https://lwn.net/Articles/1110588/"
-      ],
-      "category": "Tech",
-      "rank": 22,
-      "summary": null,
-      "title_tr": "Raspberry Pi, güncellemeleri hızlandırmak için işletim sistemi sürüm stratejisini değiştirdi",
-      "summary_tr": null
-    },
-    {
-      "title": "code.opensuse.org service scheduled to shut down in December",
-      "links": [
-        "https://lwn.net/Articles/1110585/"
-      ],
-      "category": "Tech",
-      "rank": 23,
-      "summary": null,
-      "title_tr": "code.opensuse.org hizmetinin Aralık ayında kapatılması planlanıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Three new stable Linux kernel releases announced",
-      "links": [
-        "https://lwn.net/Articles/1109665/"
-      ],
-      "category": "Tech",
-      "rank": 24,
-      "summary": null,
-      "title_tr": "Üç yeni kararlı Linux çekirdeği sürümü duyuruldu",
-      "summary_tr": null
-    },
-    {
-      "title": "Linux kernel 7.4‑rc5 prepatch made available for testing",
-      "links": [
-        "https://lwn.net/Articles/1110302/"
-      ],
-      "category": "Tech",
-      "rank": 25,
-      "summary": null,
-      "title_tr": "Linux çekirdeği 7.4‑rc5 ön yaması test amacıyla kullanıma sunuldu",
-      "summary_tr": null
-    },
-    {
-      "title": "Biologists increasingly adopt quantum computers for research",
-      "links": [
-        "https://www.nature.com/articles/d41586-026-03882-7"
-      ],
-      "category": "Tech",
-      "rank": 26,
-      "summary": null,
-      "title_tr": "Biyologlar, araştırmalarında giderek daha fazla kuantum bilgisayar kullanmaya başlıyor",
-      "summary_tr": null
-    },
-    {
-      "title": "Canon's top camera model discounted by $899",
-      "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkRqR0J2NzVYeGQ4SFJDc2ZhYVNtNVdpUkZ5N1pWbmdMdGw1WlMzZXNpcEltUEd0eldGdXN4UHAxekNXWXlNS2hsMDV2bzJPTVVBeTJlVG5jTm9XbE8tMHZDMmhJUU0yVDh1SkJJSzFocHRfTnRqdUFZTmRDWXlwU2RwZjJHcEZKSWNlQkxiY1Y5cmw4WUxTX1dYdm52b2tDamJnaG5KWkt6S216bzdSMG9XN1hMbDFfQzJ0S19GazBZUkpfMjZN?oc=5"
-      ],
-      "category": "Tech",
-      "rank": 27,
-      "summary": null,
-      "title_tr": "Canon'un en üst düzey kamera modelinde 899 dolarlık indirim",
+      "title_tr": null,
       "summary_tr": null
     }
   ]
