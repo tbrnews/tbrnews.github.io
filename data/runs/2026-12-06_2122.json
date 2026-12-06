@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "stats": {
+    "last_run": "2026-12-06T20:22:14.062Z",
+    "sources_pulled": 74,
+    "headlines_read": 57,
+    "headlines_written": 54,
+    "summaries_written": 13,
+    "summaries_failed": 6,
+    "run_count": 62
+  },
+  "headlines": [
+    {
+      "title": "OpenAI and Anthropic jointly highlight cryptography weaknesses and urge faster adoption of post‑quantum standards",
+      "links": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+      ],
+      "category": "AI",
+      "rank": 1,
+      "summary": "OpenAI and Anthropic jointly issued a statement highlighting vulnerabilities in current cryptographic standards to quantum computing threats, advocating for the accelerated adoption of post-quantum cryptography (PQC) standards. The organizations emphasized the urgency of transitioning from traditional encryption methods to quantum-resistant algorithms to safeguard future digital infrastructure. Their call aligns with broader industry efforts to mitigate risks posed by advancements in quantum computing technology.",
+      "title_tr": "OpenAI ve Anthropic, kriptografideki zayıflıkları birlikte vurguluyor ve kuantum sonrası standartların daha hızlı benimsenmesi çağrısında bulunuyor",
+      "summary_tr": "OpenAI ve Anthropic, kriptografik standartların kuantum bilgisayar tehditlerine karşı savunmasızlık taşıdığını vurgulayan ortak bir açıklama yaptı ve post-kuantum kriptografi (PQC) standartlarının hızlandırılmış şekilde benimsenmesini savunarak kriptografik geçişin önemini altını çizdi. Kuruluşlar, geleneksel şifreleme yöntemlerinden kuantum direnci olan algoritmalara geçişin aciliyetini vurguladı ve dijital altyapının gelecekteki güvenliğini sağlamaya yönelik endüstriyel çabalara paralel bir duruş sergiledi."
+    },
+    {
+      "title": "OpenAI claims AI solved the Poincaré conjecture",
+      "links": [
+        "https://www.nature.com/articles/d41586-026-03994-0"
+      ],
+      "category": "AI",
+      "rank": 2,
+      "summary": "OpenAI announced a claimed proof that the generalized Poincaré conjecture in four dimensions is false, implying there are infinitely many distinct four-dimensional spheres that cannot be smoothly transformed into one another without forming kinks. The findings rely on constructing infinite families of 'exotic' spheres and verifying their non-equivalence using Mikhail Khovanov's 1990s-invariant, Khovanov homology. These results have not yet been independently verified but include partially validated constructions in the formal language Lean. Historically, the conjecture framed one of topology's most enduring questions since its formulation by Henri Poincaré in 1904, with Grigori Perelman solving the original 3D case in 2003.",
+      "title_tr": "OpenAI, yapay zekanın Poincaré hipotezini çözdüğünü iddia ediyor",
+      "summary_tr": "OpenAI, yapay zeka şirketi, dördüncü boyuttaki Poincaré sanısının genelleştirilmiş hâlinin yanlış olduğunu iddia eden bir kanıt yayınladı. Buna göre, pürüzsüz bir şekilde birbirine dönüştürülemeyen sonsuz sayıda farklı dört boyutlu küreler mevcut. Bulgular, 'egzotik' küreler olarak adlandırılan uzayların oluşturulmasını ve bunların Mikhail Khovanov’un 1990’larda geliştirdiği Khovanov homolojisi kullanılarak doğrulanmasını içeriyor. Henüz bağımsız olarak doğrulanmamış olan bu çalışmalardan bazıları, Lean biçimsel dilinde doğrulanmıştır. Poincaré’nin 1904 yılında ortaya attığı bu soru, Grigori Perelman’ın 2003 yılında 3 boyutlu durum için çözüm bulmasına kadar topolojinin en önemli açık problemlerinden biri olarak kaldı."
+    },
+    {
+      "title": "Reports suggest AI research could expose weaknesses in encryption",
+      "links": [
+        "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"
+      ],
+      "category": "AI",
+      "rank": 3,
+      "summary": "Reports indicate AI labs discovered non-public advancements that reveal weaknesses in widely used encryption systems, prompting urgent calls from the NSA and major tech firms—including OpenAI, Anthropic, Google, and Cloudflare—to transition to post-quantum cryptography immediately. While these discoveries do not enable immediate practical attacks, they suggest encryption could be compromised sooner than expected, raising long-term security concerns. The breakthroughs specifically target lattice-based and elliptic curve cryptosystems, accelerating industry-wide migration timelines from years to months.",
+      "title_tr": "Raporlara göre, yapay zeka araştırmaları şifrelemedeki zayıf noktaları ortaya çıkarabilir",
+      "summary_tr": "AI laboratuvarlarının yaygın kullanılan şifreleme sistemlerinde zayıflıklar olduğunu ortaya çıkaran gizli ilerlemeler keşfettiği ve bunların NSA ile OpenAI, Anthropic, Google ve Cloudflare gibi büyük teknoloji şirketleri tarafından derhal post-kuantum kriptografisine geçilmesi yönünde acil çağrılara yol açtığı bildirildi. Bu keşifler şu anda uygulamaya yönelik saldırıları mümkün kılmasa da, şifrelemenin beklenenden daha erken tehlikeye girebileceğini göstermektedir. Buluşlar özellikle örgü temelli ve eliptik eğri kriptosistemlerini hedef alarak, endüstriyel geçiş zaman çizelgelerini yıllardan aylara hızlandıracak şekilde etkilemiştir."
+    },
+    {
+      "title": "UK parliamentary committee examines costs of national AI infrastructure plan",
+      "links": [
+        "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"
+      ],
+      "category": "AI",
+      "rank": 4,
+      "summary": null,
+      "title_tr": "İngiltere parlamento komisyonu, ulusal yapay zeka altyapı planının maliyetlerini inceliyor",
+      "summary_tr": null
+    },
+    {
+      "title": "Speculation about AI breaking encryption fuels public panic",
+      "links": [
+        "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+      ],
+      "category": "AI",
+      "rank": 5,
+      "summary": null,
+      "title_tr": "Yapay zekanın şifrelemeyi kıracağına dair spekülasyonlar, halk arasında paniğe yol açıyor",
+      "summary_tr": null
+    },
+    {
+      "title": "Discussion of classic, GraphRAG and Agentic retrieval‑augmented generation methods",
+      "links": [
+        "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic"
+      ],
+      "category": "AI",
+      "rank": 6,
+      "summary": null,
+      "title_tr": "Klasik, GraphRAG ve Agentic arama destekli üretme yöntemlerinin ele alınması",
+      "summary_tr": null
+    },
+    {
+      "title": "Origins of the term “Artificial Intelligence” traced to 1950s research",
+      "links": [
+        "https://nautil.us/how-artificial-intelligence-got-its-name-1287374/"
+      ],
+      "category": "AI",
+      "rank": 7,
+      "summary": null,
+      "title_tr": "“Yapay Zeka” teriminin kökeni, 1950’lerdeki araştırmalara kadar uzanmaktadır",
+      "summary_tr": null
+    },
+    {
+      "title": "Exploring hypothetical scenarios in which AI could end humanity",
+      "links": [
+        "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans"
+      ],
+      "category": "AI",
+      "rank": 8,
+      "summary": null,
+      "title_tr": "Yapay zekanın insanlığı yok edebileceği varsayımsal senaryoları incelemek",
+      "summary_tr": null
+    },
+    {
+      "title": "ESA’s Gaia mission releases map of two‑billion stars in the Milky Way",
+      "links": [
+        "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+      ],
+      "category": "Space",
+      "rank": 1,
+      "summary": "ESA’s Gaia mission has published a detailed map charting the positions of nearly two billion stars in the Milky Way, representing its third major data release. This dataset provides unprecedented precision in tracking stellar motions, distances, and chemical compositions, enhancing understanding of the galaxy’s structure and evolution. Gaia’s observations are critical for advancing astrophysics and refining models of star formation and galactic dynamics.",
+      "title_tr": "ESA’nın Gaia misyonu, Samanyolu’ndaki 2 milyar yıldızın yer aldığı haritayı yayınladı",
+      "summary_tr": "ESA’nun Gaia misyonu, Samanyolu’nda yer alan yaklaşık iki milyar yıldızın konumlarını haritalandıran ayrıntılı bir veri yayınladı ve bu üçüncü büyük veri seti oldu. Bu veri kümesi, yıldızların hareketlerinin, mesafelerinin ve kimyasal yapılarının büyük bir hassasiyetle izlenmesini sağlayarak galaksinin yapısı ve evrimine dair anlayışımızı geliştiriyor. Gaia’nın gözlemleri, astrofiziğin ilerlemesi ve yıldız oluşumu ile galaktik dinamik modellerinin iyileştirilmesi için kritik önem taşıyor."
+    },
+    {
+      "title": "Discovery of life‑essential chemical bonds in samples from asteroid Bennu",
+      "links": [
+        "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/"
+      ],
+      "category": "Space",
+      "rank": 2,
+      "summary": "Scientists analyzing samples returned to Earth by NASA’s OSIRIS-REx mission from the asteroid Bennu have detected phosphoester bonds, critical chemical bonds for life such as those found in cell membranes, DNA, and energy transfer molecules. These bonds are rare outside living organisms and had previously only been created in laboratories, but their discovery in Bennu’s material suggests they can form naturally in space. The study proposes that evaporation of water on Bennu’s parent body may have enabled reactions producing these bonds, offering insights into how life’s essential chemistry might arise abiotically.",
+      "title_tr": "Bennu asteroidinden alınan örneklerde yaşam için hayati önem taşıyan kimyasal bağların keşfi",
+      "summary_tr": "NASA’nın OSIRIS-REx görevi tarafından Bennu asteroidinden Dünya’ya getirilen örneklerin incelenmesi sonucunda, hücre zarlarında, DNA’da ve enerji transferi moleküllerinde bulunan, yaşam için kritik önem taşıyan fosfoester bağları tespit edildi. Bu bağlar, canlı organizmalar dışında oldukça nadir görülmekte ve şimdiye kadar sadece laboratuvar ortamında üretilebilmekteydi; ancak Bennu’nun materyalindeki keşifleri, bu bağların doğal olarak uzayda da oluşabileceğine işaret ediyor. Çalışma, Bennu’nun ana gövdesindeki suyun buharlaşmasının, bu bağların oluşumunu sağlayan reaksiyonlara neden olabileceğini öne sürmektedir ve yaşamın temel kimyasının abiyotik olarak nasıl ortaya çıkabileceğine dair bilgiler sunmaktadır."
+    },
+    {
+      "title": "Astronomers identify the oldest known “little red dot” with JWST",
+      "links": [
+        "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
+      ],
+      "category": "Space",
+      "rank": 3,
+      "summary": "Astronomers have detected the oldest known 'little red dot' (CW-LRD-z10) using the James Webb Space Telescope, a cosmic object from just 450 million years after the Big Bang. These red dots, abundant in the early universe but rare today, challenge existing models as their true nature remains unknown. While some signals suggest a rapidly growing black hole, alternative theories propose they could be 'black hole stars' powered by active black holes enshrouded in dense gas. Their extreme brightness and unusual spectral properties defy conventional classifications, offering a rare glimpse into early galaxy and black hole evolution.",
+      "title_tr": "Gökbilimciler, JWST ile bilinen en eski “küçük kırmızı nokta”yı tespit etti",
+      "summary_tr": "Gök bilimciler, James Webb Uzay Teleskobu’nu kullanarak Evren’in sadece 450 milyon yıl sonrasından kalan en eski 'küçük kırmızı nokta' olarak adlandırılan (CW-LRD-z10) kozmik bir nesneyi tespit etti. Erken Evren’de bol miktarda bulunan ancak günümüzde nadir görülen bu kırmızı noktalar, gerçek doğaları hala bilinmediğinden mevcut modellere meydan okuyor. Bazı sinyaller hızla büyüyen bir kara deliğe işaret ederken, diğer teoriler bunların yoğun gazla çevrili aktif kara delikler tarafından güçlendirilen 'kara delik yıldızları' olabileceğini öne sürüyor. Aşırı parlaklıkları ve alışılmadık spektral özellikleri geleneksel sınıflandırmaların ötesine geçerek, erken galaksi ve kara delik evrimine nadir bir bakış sunuyor."
+    },
+    {
+      "title": "Blue Origin conducts first hot‑fire test of New Glenn second stage on historic stand",
+      "links": [
+        "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"
+      ],
+      "category": "Space",
+      "rank": 4,
+      "summary": null,
+      "title_tr": "Blue Origin, tarihi test standında New Glenn’in ikinci kademesinin ilk sıcak ateşleme testini gerçekleştirdi",
+      "summary_tr": null
+    },
+    {
+      "title": "Scientists discover hidden glaciers inside Martian impact craters",
+      "links": [
+        "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html"
+      ],
+      "category": "Space",
+      "rank": 5,
+      "summary": null,
+      "title_tr": "Bilim insanları, Mars’taki çarpışma kraterlerinin içinde gizli buzullar keşfetti",
+      "summary_tr": null
+    },
+    {
+      "title": "Study suggests hazy exoplanet atmospheres could support prebiotic chemistry",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmZPSGQwc1hxeXFiNnh2Vl9CUWRSUnBSejRHSXNkOVB4bE53R1UzcUxvX2VVeTlUcDFqalBUcjJjRlI5ekZBTkVpek00YnFTcC1PSkhJa2JBaTBPVXk5cXRrSTVIUHpJc1l2d2pjaE5idHBsSWZuMWNNNENxeDJfOUhQbVYzYVJCeHpSUUJBNzZUdU0yYTJDN1F0dmtBR0htbE5tQVFyQTNSVVZBM1lRTkh2ZU5pZ0FY?oc=5"
+      ],
+      "category": "Space",
+      "rank": 6,
+      "summary": null,
+      "title_tr": "Bir araştırmaya göre, puslu ötegezegen atmosferleri prebiyotik kimyasal süreçlere elverişli olabilir",
+      "summary_tr": null
+    },
+    {
+      "title": "Researchers develop faster method to locate pulsars in NASA data archives",
+      "links": [
+        "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars"
+      ],
+      "category": "Space",
+      "rank": 7,
+      "summary": null,
+      "title_tr": "Araştırmacılar, NASA veri arşivlerinde pulsarları tespit etmek için daha hızlı bir yöntem geliştirdi",
+      "summary_tr": null
+    },
+    {
+      "title": "Review of current theories on the origins of fast radio bursts",
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xSHNud0RKYUJmNWFFeGlsZzNyUXpVZE41TlFqcnh0RG4tdi1NLUdsWVZhd0F2N0RNeEw2SEd3Y0RiaEpXd2J5cGtmZ1lDM1kzRUlFRG5RMS1ndjR0N3pCY1RLYVFsLTQ0QVRGMkc1OUUwdlZ0RUI4?oc=5"
+      ],
+      "category": "Space",
+      "rank": 8,
+      "summary": null,
+      "title_tr": "Hızlı radyo patlamalarının kökenine ilişkin mevcut teorilerin gözden geçirilmesi",
+      "summary_tr": null
+    },
+    {
+      "title": "Study explores whether Milky Way tidal forces explain presence of hot Jupiters",
+      "links": [
+        "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters"
+      ],
+      "category": "Space",
+      "rank": 9,
+      "summary": null,
+      "title_tr": "Araştırma, Samanyolu’nun gelgit kuvvetlerinin sıcak Jüpiterlerin varlığını açıklayıp açıklamadığını inceliyor",
+      "summary_tr": null
+    },
+    {
+      "title": "NASA astronaut to run a marathon from the International Space Station",
+      "links": [
+        "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html"
+      ],
+      "category": "Space",
+      "rank": 10,
+      "summary": null,
+      "title_tr": "NASA astronotu, Uluslararası Uzay İstasyonu’ndan bir maraton koşacak",
+      "summary_tr": null
+    },
+    {
+      "title": "Curiosity rover’s under‑belly camera highlighted in recent Mars update",
+      "links": [
+        "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+      ],
+      "category": "Space",
+      "rank": 11,
+      "summary": null,
+      "title_tr": "Son Mars güncellemesinde Curiosity gezgininin alt kısmındaki kamera öne çıkarıldı",
+      "summary_tr": null
+    },
+    {
+      "title": "Astronomy Picture of the Day features Messenger spacecraft on Dec 5, 2026",
+      "links": [
+        "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
+      ],
+      "category": "Space",
+      "rank": 12,
+      "summary": null,
+      "title_tr": "“Günün Astronomi Fotoğrafı” köşesi, 5 Aralık 2026 tarihinde Messenger uzay aracını konu alıyor",
+      "summary_tr": null
+    },
+    {
+      "title": "Historical note: First servicing of Hubble Space Telescope in 1993",
+      "links": [
+        "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-5-1993-service-on-the-hubble-begins/"
+      ],
+      "category": "Space",
+      "rank": 13,
+      "summary": null,
+      "title_tr": "Tarihsel not: Hubble Uzay Teleskobu’nun ilk bakım çalışması 1993 yılında gerçekleştirildi",
+      "summary_tr": null
+    },
+    {
+      "title": "Weekly sky guide highlights Moon‑Virgo conjunction and Venus visibility",
+      "links": [
+        "https://www.astronomy.com/observing/the-sky-today-saturday-december-5-2026/"
+      ],
+      "category": "Space",
+      "rank": 14,
+      "summary": null,
+      "title_tr": "Haftalık gökyüzü rehberi, Ay-Başak burcu birleşimini ve Venüs’ün gözle görülürlüğünü öne çıkarıyor",
+      "summary_tr": null
+    },
+    {
+      "title": "On this day in 2014: Orion spacecraft’s first uncrewed test flight to the Moon",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnpHMFRQSnF5S0dITUJPVzczRHFzbWJhQTdhWklRZW5PMDh6SWtveWI3UTZBVGVibXN0NC1qVUV4Qm5PeVZfLUszNGNhNjBOcThTeXJzMXlPb3J2bXdkem8xaUdhUExRc3paYlNVVzc3YTBLRy1MWTJNSTBzNUl1Nmpn?oc=5"
+      ],
+      "category": "Space",
+      "rank": 15,
+      "summary": null,
+      "title_tr": "2014 yılının bugününde: Orion uzay aracının Ay’a yaptığı ilk insansız deneme uçuşu",
+      "summary_tr": null
+    },
+    {
+      "title": "U.S. F‑16 downed or crashes near Iran, pilot rescued by autonomous drone boat",
+      "links": [
+        "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUER6azlzcVhRUEV2WksyN1NYc0wzNFpfd3RQc0pOdV9GYTd2ZlRTS1lnY1JZS0JvdVAwM0VzTlFNWElwQ0llUnVSU0pGdW8yZWRSbDg0OUdHdDVSekV1Ymdld0RhTEozS3JkQVMzblN3a29Md0hwRm44T0FPcHRvV0FnNzhvNUswendaM2MwRnNXMUlYZHlIOXZGZVloZUtrX1BwSW1pNmhpRnRwcDFN?oc=5"
+      ],
+      "category": "Geopolitics",
+      "rank": 1,
+      "summary": "A U.S. F‑16 aircraft reportedly went down near Iran, with the pilot subsequently rescued by an autonomous drone boat. The incident highlights evolving military capabilities involving unmanned systems. Further details about the cause of the crash, the drone boat's origin, or official statements remain unconfirmed.",
+      "title_tr": "İran yakınlarında bir ABD F-16 uçağı düşürüldü ya da düştü; pilot, otonom insansız deniz aracı tarafından kurtarıldı",
+      "summary_tr": "Bir ABD F‑16 uçağının İran yakınlarında düştüğü veya düştüğü bildirildi; pilotun ardından otonom bir insansız bot tarafından kurtarıldığı belirtildi. Olay, insansız sistemlerin askerî yeteneklerdeki gelişen rolünü vurguladı. Kazanın nedeni, insansız botun kaynağı veya yetkililerin açıklamaları konusunda ise doğrulanmış detaylar bulunmamaktadır."
+    },
+    {
+      "title": "Brief roundup: renewed conflict in DR Congo, Russian attacks in Ukraine, and Soil Day chocolate alert",
+      "links": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168938"
+      ],
+      "category": "Geopolitics",
+      "rank": 2,
+      "summary": "Conflict in eastern DR Congo has flared again, displacing families and threatening humanitarian progress just as support wanes, UNICEF warned. Simultaneously, the UN decried escalating Russian drone and missile strikes on Ukrainian cities that killed or injured over 110 civilians in a single night. Marking World Soil Day, FAO alerted that widespread soil degradation in Latin America allows cadmium to enter cacao, risking both public health and a $4.5 billion annual trade loss for small producers whose livelihoods depend on cocoa.",
+      "title_tr": "Kısa özet: Kongo Demokratik Cumhuriyeti’nde çatışmaların yeniden alevlenmesi, Ukrayna’da Rus saldırıları ve “Toprak Günü” çikolata uyarısı",
+      "summary_tr": "Doğu Demokratik Kongo Cumhuriyeti'ndeki çatışma yeniden alevlendi, aileleri yerinden etti ve insani yardımın azalmasıyla tehdit edilen ilerlemeler tehlikeye düştü, UNICEF uyardı. Aynı zamanda BM, bir gecede 110'dan fazla sivili öldüren ya da yaralayan Ukrayna'daki Rus drone ve füze saldırılarını kınadı. Dünya Toprak Günü'nde FAO, Latin Amerika'daki yaygın toprak bozulmasının kakao bitkisine kadmiyum girmesine izin verdiğini, hem halk sağlığını hem de küçük üreticilerin geçim kaynağı olan kakao ticaretinde yıllık 4,5 milyar dolarlık kayıp riskini ortaya koydu."
+    },
+    {
+      "title": "U.S. official says China tested a novel space‑based weapon",
+      "links": [
+        "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+      ],
+      "category": "Geopolitics",
+      "rank": 3,
+      "summary": "A U.S. official confirmed that China conducted the first known test of a novel space-based weapon in October 2026, when a satellite named Shiyan-33 reportedly intercepted a ground-launched missile in mid-flight from low-Earth orbit. While China denies weaponizing space and claims adherence to peaceful use, the test underscores Beijing’s rapid military advancements in orbit and raises strategic concerns in Washington, particularly regarding potential ripple effects for global missile defense and satellite security. Pentagon leaders are expediting a parallel U.S. program, Golden Dome, citing the need to match or exceed China’s capabilities amid fears of a renewed space arms race.",
+      "title_tr": "Bir ABD’li yetkili, Çin’in uzay tabanlı yeni bir silahı test ettiğini söyledi",
+      "summary_tr": "Amerikalı bir yetkili, Çin’in Ekim 2026’da Shiyan-33 adlı bir uydunun alçak dünya yörüngesinden fırlatılan bir yerden havaya füzeyi orta menzilde engellediği, böylece kaydedilmiş ilk uzay tabanlı silah testini gerçekleştirdiğini doğruladı. Çin, uzayın silahlandırılmasına karşı olduğunu ve barışçıl kullanıma bağlı kaldığını iddia etse de, bu test Pekin’in yörüngedeki askerî ilerlemelerinin hızını ve Washington’da küresel füze savunması ile uydu güvenliği açısından stratejik kaygılar doğurabileceğini gösteriyor. ABD’nin Lateral Dome adlı programında Pentagon liderleri, uzayda silahlanmaya yönelik yenilenmiş bir yarışın ortasında iddialı bir şekilde Çin’in kapasitesine yetişmeye veya onu geçmeye çalışıyor."
+    },
+    {
+      "title": "Analysis argues NATO should act without full consensus against Russian aggression",
+      "links": [
+        "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/"
+      ],
+      "category": "Geopolitics",
+      "rank": 4,
+      "summary": null,
+      "title_tr": "Analizlere göre NATO, Rus saldırganlığına karşı tam bir mutabakat sağlanmasa bile harekete geçmelidir",
+      "summary_tr": null
+    },
+    {
+      "title": "UN Security Council deadlock stalls election of new Secretary‑General",
+      "links": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168937"
+      ],
+      "category": "Geopolitics",
+      "rank": 5,
+      "summary": null,
+      "title_tr": "BM Güvenlik Konseyi’ndeki çıkmaz, yeni Genel Sekreter’in seçilmesini engelliyor",
+      "summary_tr": null
+    },
+    {
+      "title": "Greece embarks on Gulf tour following Mecca Alliance and Libya pact",
+      "links": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxONm5aUGZ0MURUYWZYc2IySWJqdEN2aVBPRDNDOWw2OXZBalNncklfMDNTUzBxT1BKNUJtTnI0VTNudWdHR3p3NFdpNnVCYUVqcm80aG9BMVo5bVYyQTE4d3FtZ0VvTm1mRF8tU1VlSTd3WXAtTnRKczdHckxTV182MHY5Q2JOMXZTOExLd2d2VWlncnU1U1RDdWFsOWxVTkROR3V3TVYyZVNQeGNZcHA5RHFRczQtd3pPaVVMODRxSHVyTjhTMGJiQkVPWDhhWXc?oc=5"
+      ],
+      "category": "Geopolitics",
+      "rank": 6,
+      "summary": null,
+      "title_tr": "Yunanistan, Mekke İttifakı ve Libya anlaşmasının ardından Körfez turuna çıkıyor",
+      "summary_tr": null
+    },
+    {
+      "title": "U.S. Army announces execution of former Fort Hood shooter Nidal Hasan",
+      "links": [
+        "https://www.mynet.com/haber/abd-ordusu-fort-hood-saldirisini-gerceklestiren-nidal-hasan-i-kursuna-dizerek-idam-etti-110107323963"
+      ],
+      "category": "Geopolitics",
+      "rank": 7,
+      "summary": null,
+      "title_tr": "ABD Ordusu, Fort Hood’daki eski saldırgan Nidal Hasan’ın idam edildiğini duyurdu",
+      "summary_tr": null
+    },
+    {
+      "title": "Schengen area introduces 36‑hour passport‑control rule",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0JuLVlHT2hIc2NCZ1FBRWc3QmhjMDN5UFRIQm96Z2wtTjF4WG9RZEd3Z2h5SWxvaXNiMnUtOXRfUXlpY0RpcVNQMU1wa0ZBSVY3YVkxajZxMTF2Q2ZMbWxEejNqYmFyOUQyT285YWh4ZEJ4ZjdKc09ndk83eno2cTlfU241dWxUeVFVQXRUbXRSUC0zcF9tMUFON3NieEdWbW1UVWJwbGxtaEsxZVpDMExOTQ?oc=5"
+      ],
+      "category": "Geopolitics",
+      "rank": 8,
+      "summary": null,
+      "title_tr": "Schengen Bölgesi, 36 saatlik pasaport kontrol kuralını uygulamaya koydu",
+      "summary_tr": null
+    },
+    {
+      "title": "New ban on certain plastic products announced",
+      "links": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjRSbmhpODlLTXdKUEV3OHN6OW5wODZEeFJmNEMwNENXcFdRVzFXNnpYdjZSZEozb0lwcmpTVkJRUUtNU1RvMkxKajBMZEF6SFB2SlFocUcwMFdVRU1GbThFU0M2b3JBVHd5QXdnTEFWa2hlT1NLZWRZakd4c1lIRnd3Y0RHN1pFc2F3aw?oc=5"
+      ],
+      "category": "Geopolitics",
+      "rank": 9,
+      "summary": null,
+      "title_tr": "Belirli plastik ürünlere yönelik yeni yasak açıklandı",
+      "summary_tr": null
+    },
+    {
+      "title": "Proposal for a libertarian charter city on St. Nevis with extensive legal exemptions",
+      "links": [
+        "https://feeds.feedblitz.com/~/976011755/0/marginalrevolution~Charter-city-for-St-Nevis.html"
+      ],
+      "category": "Geopolitics",
+      "rank": 10,
+      "summary": null,
+      "title_tr": "St. Nevis’te kapsamlı yasal muafiyetlere sahip bir özgürlükçü şartname şehri kurulmasına yönelik öneri",
+      "summary_tr": null
+    },
+    {
+      "title": "Turkish party leader urges legislation based on İmamoğlu’s degree",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVEU3ZVRJVVhhWHM4azBIaWpvb0NpT1Jqamw0aHpHaFFpbWlqa1RJXzhtZ3hrN1d3RFJlako3YW1KX0xTQlRGb1pRME00YjRUVHNQTnFkelFYcm1xUFd4dmJidzItcWdoSG5oaHZPQjM4MTgzeEJqbkVqZGE4YVZWVHc0Wm9EcjJCYkQ4ejJKVjBOLTIydzBnMmRRZjkxX2Fud081N2R2X1BuQQ?oc=5"
+      ],
+      "category": "Turkey",
+      "rank": 1,
+      "summary": "No summary available: scraping failure",
+      "title_tr": "Türk parti lideri, İmamoğlu’nun diplomasına dayalı bir yasa çıkarılmasını talep etti",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+    },
+    {
+      "title": "CHP releases map detailing alleged fund theft network",
+      "links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3JGRTY5ZUF3LV9laU9NMlR6SXREVnNCejBWOWFrTDd4UF83UHJ2UXJ1bHJCcDJPOFh2c3hoVEFxNFBUN192UGlSdDZUM0NUVl9UcnZCelJnQV84WlA0eWcycmhJRkI0WDEyNUkxV2NyZjVRenF6TGVicEpRQ2daczlvVFMyWlAtNEstVG12UTQ1MlQ5YjhuYVpKRmdEVkZPVTY2ZGJLX1hJbl9PTDBZ?oc=5"
+      ],
+      "category": "Turkey",
+      "rank": 2,
+      "summary": "No summary available: scraping failure",
+      "title_tr": "CHP, iddia edilen fon hırsızlığı ağını ayrıntılı olarak gösteren bir harita yayınladı",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+    },
+    {
+      "title": "Municipal employee stabbed to death in Rize, suspect identified",
+      "links": [
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd3N1dmlOcXFQcDVHSnZNbW82Y2VGYzN4d3RydW4wRVJ0OEpDM3FHNkQxTXQwelVnRlFBc0lvYmdpcXJubDJ3ZDVobG56TzJ5UjB3bnhIYWZiVjh6cXVONEF0N0NQMDhZWERNVDd5c0IxZVFveVNjZGZSdVAxZnNGQnRUeklDc0NZSUZtUTZJTlotVHVnbXU2OHhTOUVBRllnTjNDMmtweFBhdzR5Zm5KN3Zzc29nb1ZNQmpfb2MxVElxMENGbWQzWUxPekE1aTlEWldvX2Z5VkQ0VGxjN0l4akZnMEJScktfWXE5UnRaNWp6VURUdXc?oc=5"
+      ],
+      "category": "Turkey",
+      "rank": 3,
+      "summary": "No summary available: scraping failure",
+      "title_tr": "Rize’de bir belediye çalışanı bıçaklanarak öldürüldü, şüphelinin kimliği tespit edildi",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+    },
+    {
+      "title": "Indonesia lifts HIV treatment coverage from 45 % to 66 % by October 2026",
+      "links": [
+        "https://news.un.org/feed/view/en/story/2026/12/1168940"
+      ],
+      "category": "Science",
+      "rank": 1,
+      "summary": "Indonesia raised HIV treatment coverage from 45 percent at the end of 2023 to 66 percent by October 2026 through expanded clinic hours, decentralized services, simplified regimens, and community engagement, supported by UNAIDS and partners. The pace of progress accelerated from one–two percentage points annually to seven since 2023, yet stigma and loss to follow-up remain obstacles. Around 560,000 people live with HIV in the country, and roughly 18,000 AIDS-related deaths occurred in 2025.",
+      "title_tr": "Endonezya, Ekim 2026’ya kadar HIV tedavisi kapsama oranını %45’ten %66’ya çıkaracak",
+      "summary_tr": "Endonezya, 2023 sonundaki yüzde 45'lik HIV tedavi kapsamını Aralık 2026 itibarıyla yüzde 66'ya yükseltti. Bu ilerleme, kliniğin çalışma saatlerinin uzatılması, hizmetlerin yerelleştirilmesi, tedavi rejimlerinin basitleştirilmesi ve topluluk katılımının artırılması ile sağlandı. UNAIDS ve ortaklarının destekleriyle bu ilerleme kaydedilmiş olup, bulaşma oranı yıllık yedi puan artış gösterdi. Ülkede yaklaşık 560.000 kişinin HIV ile yaşadığı tahmin ediliyor ve 2025 yılında yaklaşık 18.000 kişi AIDS'e bağlı nedenlerden hayatını kaybetti."
+    },
+    {
+      "title": "New research sheds light on molecular basis of tardigrade resilience",
+      "links": [
+        "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/"
+      ],
+      "category": "Science",
+      "rank": 2,
+      "summary": "Tardigrades, also known as water bears, can endure extreme conditions such as high radiation, freezing temperatures, and dehydration by entering a state called anhydrobiosis. New research in Nature reveals how these creatures preserve their cellular structures during this process. Their cells are densely packed with molecules even when hydrated, and around 83 percent of their ribosomes remain inactive, likely to protect them from damage. Upon rehydration, tardigrades synthesize new proteins to recover, a resilience mechanism that could allow them to survive on Mars for over a thousand years in ideal conditions.",
+      "title_tr": "Yeni bir araştırma, tardigradların dayanıklılığının moleküler temellerine ışık tutuyor",
+      "summary_tr": "Su olarak da bilinen su ayıları olarak adlandırılan tardigradlar, anhidrobiyoz adı verilen bir duruma geçerek yüksek radyasyon, donma sıcaklıkları ve susuzluk gibi aşırı koşullara dayanabilir. Doğa dergisinde yayınlanan yeni araştırma, bu canlıların hücresel yapılarını bu süreç sırasında nasıl koruduklarını ortaya koyuyor. Su ayılarının hücreleri, hidrasyonda bile yoğun bir şekilde molekül içeriyor ve ribozomlarının yaklaşık yüzde 83'ü aktif değil, muhtemelen onları hasardan korumak için inaktif kalıyor. Yeniden hidrasyon sırasında tardigradlar, hasar gören proteinleri yenilemek için yeni proteinler sentezleyerek toparlanma sürecini başlatıyor. Bu dayanıklılık mekanizması, ideal koşullarda tardigradların 1000 yıldan fazla Mars'ta hayatta kalmalarına olanak tanıyabilir."
+    },
+    {
+      "title": "Meteorological service warns of snow and near‑freezing temperatures in Istanbul",
+      "links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzZyWHo4ZzNvYU1DSWpPcThES2ZNVFRVWkJPV2pqdVdWVF9pdGNQWklhV1RKZ3FlblhkSWNSdWxIeUp2NlNtVXFKUl9NRGdCLTBUcnlNSmxNZFVaZ0t2Qll1cVdpODR2aHMxVmF4NVF1Z2kzSG9CcDJKRGt2RGxwVEpNdlpBZE5iZTFDdzFvZzF4a0w3TGlrM0VoVG5leUFkWjBOS3N4Vmd6SkJkT2c?oc=5"
+      ],
+      "category": "Science",
+      "rank": 3,
+      "summary": "No summary available: scraping failure",
+      "title_tr": "Meteoroloji servisi, İstanbul’da kar ve sıfıra yakın sıcaklıklar konusunda uyarıda bulundu",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+    },
+    {
+      "title": "Estimated cost of a U.S. government stake in Nvidia exceeds $300 billion",
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5"
+      ],
+      "category": "Tech",
+      "rank": 1,
+      "summary": "No summary available: scraping failure",
+      "title_tr": "ABD hükümetinin Nvidia’daki hisselerinin tahmini değeri 300 milyar doları aşıyor",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+    },
+    {
+      "title": "Bitcoin price falls below $42,000 after large $1.2 billion movement and OpenAI‑related speculation",
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaVIzNjZRUzNybVFBeWZyLWpNdjJibkRjQUdrZHZDZ0xfRUhpaXVMbmlsLTlfbEFENVN5LUNtZnhXcDF5M0t2T1FUN3B1VThlc2Jyd3ZOZ3Y1X2dpYlBnY3N5N245djBsUm1iU0dyTTV4c2lxTk1LdkxaQ2VmTDRlaGJNcjlpUEpOY2dyQlVobkxiMkZtNW82TGNEUkFrcmRaa0xiZDJ5RFNISFNXcWVRV3lOalFUTVhqeUdfZW9CTUpFNE5qbkYxdmRDekJ6ZGxL?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5"
+      ],
+      "category": "Tech",
+      "rank": 2,
+      "summary": "No summary available: scraping failure",
+      "title_tr": "1,2 milyar dolarlık büyük bir hareketin ve OpenAI ile ilgili spekülasyonların ardından Bitcoin fiyatı 42.000 doların altına düştü",
+      "summary_tr": "Özet bulunmuyor: veri alma işlemi başarısız oldu"
+    },
+    {
+      "title": "Mixpanel reports a security breach affecting its customers",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+      ],
+      "category": "Tech",
+      "rank": 3,
+      "summary": "Mixpanel disclosed a new security breach on December 5, 2026, after attackers exploited a vulnerability in third-party open-source software used by its web application. The company took immediate steps, including patching the flaw, forcing password resets, and revoking OAuth access, but did not reveal details about the exploited vulnerability, the number of affected customers, or what data may have been exposed. Mixpanel confirmed it directly notified impacted customers and warned of potential phishing attempts.",
+      "title_tr": "Mixpanel, müşterilerini etkileyen bir güvenlik ihlali olduğunu bildirdi",
+      "summary_tr": "Mixpanel 5 Aralık 2026 tarihinde, üçüncü taraf açık kaynak kodlu bir yazılımda yer alan bir güvenlik açığından yararlanan saldırganların web uygulamasını hedef almasının ardından yeni bir güvenlik ihlalini açıkladı. Şirket, ilgili açıktan yama uygulayarak, parola yenilemelerini zorunlu kılarak ve OAuth erişimlerini iptal ederek adımlar attıysa da, kullanılan güvenlik açığının detayları, etkilenen müşteri sayısı veya açığa çıkabilecek verilerin niteliği hakkında bilgi vermedi. Mixpanel, etkilenen müşterilere doğrudan bildirimde bulunduğunu ve potansiyel kimlik avı girişimlerine karşı uyardığını doğruladı."
+    },
+    {
+      "title": "Nvidia postpones 10‑Q filing after internal safeguard failures discovered",
+      "links": [
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5"
+      ],
+      "category": "Tech",
+      "rank": 4,
+      "summary": null,
+      "title_tr": "Nvidia, iç güvenlik önlemlerinde tespit edilen aksaklıklar üzerine 10-Q raporunun sunulmasını erteledi",
+      "summary_tr": null
+    },
+    {
+      "title": "Microsoft shares experience worst weekly decline since March 2020",
+      "links": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOckUwV3pKNWJzcDRxYVB1RlZIMFhvLWNlY3ZkVGJFQnlhcUIyVy0tR0ltbEJodVRXUDZ1QmYyNV8tSnlxa3RWYjk0aE5NdGVidHJTTV9pZTBWbmJCc21sTGhjbFBwNDBPMEZEcHlSZjVmcnNiX0lRUFp1VjloN1ZNdGJFWkhtLVhhbXBNeTh1SjVjN2F3N25iWWxtYw?oc=5"
+      ],
+      "category": "Tech",
+      "rank": 5,
+      "summary": null,
+      "title_tr": "Microsoft hisseleri, Mart 2020'den bu yana en kötü haftalık düşüşünü yaşadı",
+      "summary_tr": null
+    },
+    {
+      "title": "Study examines how TikTok’s algorithm may exploit teenage insecurity",
+      "links": [
+        "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+      ],
+      "category": "Tech",
+      "rank": 6,
+      "summary": null,
+      "title_tr": "Araştırma, TikTok’un algoritmasının ergenlerin güvensizlik duygusunu nasıl istismar edebileceğini inceliyor",
+      "summary_tr": null
+    },
+    {
+      "title": "GL.iNet confirms use of reverse shells on routers during breach response",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+      ],
+      "category": "Tech",
+      "rank": 7,
+      "summary": null,
+      "title_tr": "GL.iNet, güvenlik ihlali müdahalesi sırasında yönlendiricilerde ters kabukların kullanıldığını doğruladı",
+      "summary_tr": null
+    },
+    {
+      "title": "Fake Google Play and App Store pages used for casino scams",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+      ],
+      "category": "Tech",
+      "rank": 8,
+      "summary": null,
+      "title_tr": "Kumarhane dolandırıcılıklarında kullanılan sahte Google Play ve App Store sayfaları",
+      "summary_tr": null
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang repeats \"I do not recall\" 138 times in testimony",
+      "links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNl96VnA5Qk9DUlYzcDJOV3ZUelJBWTBNWncwNEZ1Nk5aWlJhWDliRzdnRzZ0cmNIR2hQc2RrZGx0aTIzVThscHhWU0ljc29zdHU4UTBQbHJPdVhVNlFjTXZfQkRONDJIZ0tPVmhnRU8yaXZrcGV2SEYxaEtCLUM4TjdiLXNiLXNKUkhPcFpfR2FFbkprNm5YTU9QVlh4ZWEtRkhhWGhFeU4wWXJFXzZhYnRvSGtBOGNRSkpfeWVKUm9fTUgyRDY5dFV3?oc=5"
+      ],
+      "category": "Tech",
+      "rank": 9,
+      "summary": null,
+      "title_tr": "Nvidia CEO'su Jensen Huang, ifade sırasında 138 kez “Hatırlamıyorum” dedi",
+      "summary_tr": null
+    },
+    {
+      "title": "Dyson explains failure of its AI‑enabled CameraJet toothbrush model",
+      "links": [
+        "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/"
+      ],
+      "category": "Tech",
+      "rank": 10,
+      "summary": null,
+      "title_tr": "Dyson, yapay zeka destekli CameraJet diş fırçası modelinin başarısızlığını açıklıyor",
+      "summary_tr": null
+    },
+    {
+      "title": "Zhang Yunyi wins Excel esports world title over Andrew Ngai",
+      "links": [
+        "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686"
+      ],
+      "category": "Tech",
+      "rank": 11,
+      "summary": null,
+      "title_tr": "Zhang Yunyi, Andrew Ngai’yi yenerek Excel e-spor dünya şampiyonluğunu kazandı",
+      "summary_tr": null
+    },
+    {
+      "title": "Kalshi positions its event contracts as a form of micro‑insurance for small businesses",
+      "links": [
+        "https://feeds.feedblitz.com/~/976005995/0/marginalrevolution~Microinsurance-sales-from-Kalshi.html"
+      ],
+      "category": "Tech",
+      "rank": 12,
+      "summary": null,
+      "title_tr": "Kalshi, etkinlik sözleşmelerini küçük işletmeler için bir tür mikro sigorta olarak konumlandırıyor",
+      "summary_tr": null
+    },
+    {
+      "title": "Guide to installing custom fonts on Kindle e‑readers",
+      "links": [
+        "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/"
+      ],
+      "category": "Tech",
+      "rank": 13,
+      "summary": null,
+      "title_tr": "Kindle e-okuyuculara özel yazı tiplerini yükleme kılavuzu",
+      "summary_tr": null
+    },
+    {
+      "title": "In‑flight entertainment system stops working on flight to Doha",
+      "links": [
+        "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332"
+      ],
+      "category": "Tech",
+      "rank": 14,
+      "summary": null,
+      "title_tr": "Doha’ya giden uçuşta uçak içi eğlence sistemi çalışmaz hale geldi",
+      "summary_tr": null
+    }
+  ]
+}
